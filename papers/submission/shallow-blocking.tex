@@ -1,0 +1,314 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=30mm,vmargin=31mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A universal bound for shallow blocking sets in finite projective planes},
+  pdfkeywords={finite projective plane, blocking set, linear hypergraph, probabilistic method}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\F}{\mathcal F}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\Bin}{\operatorname{Bin}}
+\newcommand{\capq}{t_q}
+\newcommand{\formalrepo}{https://github.com/Heinz1729/erdos1159-shallow-blocking}
+\newcommand{\proofrev}{bf00c955aeb57f63b821dbf14c106fe0a946f538}
+\title{A universal bound for shallow blocking sets\\in finite projective planes}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A blocking set in a finite projective plane is a set of points meeting every
+line. We bound the largest intersection of a line with such a set, uniformly
+over all planes of a given order. For every finite projective plane of order
+$q$, we prove that there is a blocking set meeting each line in at most
+$\lceil \ee\ln q-\tfrac12\ln\ln q+64\rceil$ points. This improves the leading
+coefficient in the logarithmic estimate of Erd\H{o}s, Silverman and Stein
+and gives a negative second-order term. The proof starts with an independent
+sample of points and trims lines whose intersections exceed the desired cap.
+To bound the probability that a line loses its entire sample, we condition on
+the intersection points shared by the lines that witness the deletions.
+A weighted sum over all lines then permits the remaining empty lines to be
+hit one at a time within the same cap. The argument applies to uniform linear
+hypergraphs with the corresponding bounds on degree and number of edges.
+\end{abstract}
+\noindent\textbf{Keywords}\quad Finite projective plane, blocking set, linear hypergraph,
+probabilistic method.\\
+\textbf{Mathematics Subject Classification (2020)}\quad 51E21, 05D40.
+
+\section{The largest line intersection}\label{sec:intro}
+Let $\Pi$ be a finite projective plane of order $q$. For a set $S$ of its
+points write $h_S(J)=|S\cap J|$ for the number of points on a line $J$.
+Call $S$ a blocking set if $h_S(J)\ge1$ for every $J$, and put
+\[
+ d(\Pi)=\min_{S\ \text{blocking}}\ \max_{J\ \text{a line of }\Pi} h_S(J).
+\]
+Erd\H{o}s asked whether $d(\Pi)$ is bounded by an absolute constant.
+Erd\H{o}s, Silverman and Stein proved that, for every $c>2\ee$ and all
+sufficiently large $q$, every plane of order $q$ has $d(\Pi)<c\ln q$
+\cite[p.~255]{ESS}. Throughout, logarithms are natural.
+
+\begin{theorem}\label{thm:plane}
+For every finite projective plane $\Pi$ of order $q\ge2$,
+\[
+ d(\Pi)\le \capq,\qquad
+ \capq=\left\lceil \ee\ln q-\tfrac12\ln\ln q+64\right\rceil .
+\]
+\end{theorem}
+
+The bound holds for non-Desarguesian planes as well. For classical planes,
+field structure gives other bounds. Taking unions of conics, Abbott and
+Liu obtained $d(\mathrm{PG}(2,q))<c\ln q$ for every $c>2/\ln 2$ and all
+sufficiently large odd prime powers $q$ \cite{AL}.
+For a fixed odd prime $r$, Boros obtained property $B(r+2)$ in
+$\mathrm{PG}(2,r^s)$, so each line meets the set in at most $r+1$ points
+\cite{Boros}. Asgarli, Ghioca and Yip studied blocking sets constructed from
+unions of fixed-degree curves in $\mathrm{PG}(2,q)$ \cite{AGY}. Theorem
+\ref{thm:plane} uses only incidences. Whether arbitrary planes admit a
+uniform $o(\ln q)$ bound, or an absolute constant, remains open. Our
+convention allows a blocking set to contain a line. For all sufficiently
+large $q$ the estimate $\capq<q+1$ itself excludes this possibility, so the
+intersection with each line is then a nonempty proper subset as in
+property $B(s)$ of \cite{ESS}.
+
+We prove the following set-system version. A family is \emph{linear} if
+two distinct members have at most one point in common.
+
+\begin{theorem}\label{thm:family}
+Let $q\ge2$ be an integer. Let $\F$ be a family of at most $q^2+q+1$
+subsets of a finite set $V$, each of size $q+1$. Suppose $\F$ is linear
+and each point of $V$ is in at most $q+1$ members of $\F$. Then some
+$S\subseteq V$ satisfies $1\le h_S(J)\le\capq$ for every $J\in\F$.
+\end{theorem}
+
+A plane of order $q$ has $q^2+q+1$ lines, $q+1$ points per line and $q+1$
+lines through each point. Its lines therefore satisfy the hypotheses of
+Theorem~\ref{thm:family}, giving Theorem~\ref{thm:plane}. In the proof we
+call the members of $\F$ lines. Write $L=\ln q$ and $t=\capq$.
+Since $\ln L\le L-1$, we have $t\ge64$ and $t\ge L$. For $2\le q<64$,
+take $S=V$. In the rest of the proof $q\ge64$.
+
+To see the scale of the construction, sample each point with probability
+$L/(q+1)$. A line then has mean load $L$ and is empty with probability at
+most $1/q$. This leaves at most $(q^2+q+1)/q$ empty lines in expectation, a number
+small enough for the repair in Section~\ref{sec:repair}. Some lines will
+exceed $t$. Trimming them can create further empty lines, and the deletions
+at different points of one line can be dependent.
+Section~\ref{sec:trim} bounds the cost of these deletions.
+
+\section{A point probability at the trimming threshold}\label{sec:atom}
+We first record a binomial estimate, including its prefactor. It is this
+prefactor that supplies the second term in Theorem~\ref{thm:plane}.
+
+\begin{lemma}\label{lem:atom}
+If $Y\sim\Bin(n,a)$ has positive variance $\sigma^2=na(1-a)$, then
+$\Pr(Y=j)\le(2\sigma)^{-1}$ for every integer $j$.
+\end{lemma}
+\begin{proof}
+Write $b_j=\Pr(Y=j)$ and $\mu=na$. Put $F_j=j(1-a)b_j$ for $0\le j\le n$
+and $F_{n+1}=0$. The binomial recursion gives $F_{j+1}=a(n-j)b_j$, hence
+$F_{j+1}-F_j=(\mu-j)b_j$. For $0\le u\le n+1$, summing and using the
+equality of the positive and negative mean deviations gives
+\[
+ F_u=\sum_{j<u}(\mu-j)b_j
+ \le \E(\mu-Y)_+=\tfrac12\E|\mu-Y|\le\tfrac12\sigma ,
+\]
+where $x_+=\max(x,0)$. For $j\ge\mu$ we have $F_j\ge\sigma^2 b_j$,
+and for $j\le\mu$ we have $F_{j+1}\ge\sigma^2 b_j$. This proves the bound.
+\end{proof}
+
+\begin{lemma}\label{lem:tilt}
+Put $p=L/(q+1)$ and $A_0=\exp((\ee-1)L-t)/\sqrt L$. Then
+$A_0\le\ee^{-64}/q$. If $(q+1)/2\le n\le q+1$ and $X\sim\Bin(n,p)$,
+then, for every integer $j$,
+\begin{equation}\label{eq:mass}
+ \Pr(X=j)\le A_0\ee^{\,t-j}.
+\end{equation}
+For every nonnegative integer $w$,
+\begin{equation}\label{eq:three}
+ \E(X+w-t)_+\le A_0\ee^w,\qquad
+ \Pr(X>t)\le A_0,\qquad
+ \E 4^{\min(X,t)-t}\le 4A_0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let $D=1+(\ee-1)p$ and $a=\ee p/D$. If $Y\sim\Bin(n,a)$, the binomial
+formula gives $\Pr(X=j)=D^n\ee^{-j}\Pr(Y=j)$. Since $q\ge64$,
+$p\le1/8$ and $p\le a\le1/2$. Consequently $na(1-a)\ge L/4$.
+Lemma~\ref{lem:atom} bounds each point mass of $Y$ by $1/\sqrt L$,
+while $D^n\le\exp((\ee-1)L)$. This proves \eqref{eq:mass}. At
+$t\ge\ee L-\tfrac12\ln L+64$, the factor $\exp(\tfrac12\ln L)$ is
+exactly cancelled by $\sqrt L$, giving $A_0\le\ee^{-64}/q$.
+
+For the first estimate in \eqref{eq:three}, sum \eqref{eq:mass} at
+$j=t-w+r$, $r\ge1$, with weight $r$. The resulting factor
+$\sum_{r\ge1}r\ee^{-r}=\ee/(\ee-1)^2$ is less than one.
+The tail $j>t$ contributes at most $A_0/(\ee-1)$. For the last estimate
+split at $t$. For $j\le t$ put $r=t-j$ and sum $A_0(\ee/4)^r$.
+Adding the tail gives
+$A_0((1-\ee/4)^{-1}+(\ee-1)^{-1})<4A_0$.
+\end{proof}
+
+\section{Empty lines after trimming}\label{sec:trim}
+Independently include each point in a set $A$ with probability $p$.
+Given $A$, on every line $H$ choose a uniformly random subset of
+$A\cap H$ of size $\min(h_A(H),t)$, independently from line to line.
+Delete any point of $A$ rejected by at least one of its lines and call the
+remaining set $S_0$. Every line now has load at most $t$.
+
+\begin{proposition}\label{prop:empty}
+For every $J\in\F$, $\Pr(S_0\cap J=\varnothing)\le 3/(2q)$.
+\end{proposition}
+\begin{proof}
+Fix the entire sample on $J$ and write $s=h_A(J)$. Suppose first that
+$s\le t$, so $J$ rejects none of its own sampled points. Put
+$K=\lfloor L/4\rfloor$ and $k=\min(s,K)$. Choose $k$ of the $s$ points
+by a fixed ordering of $V$, and denote them by $x_1,\ldots,x_k$.
+If $J$ ends up empty, each $x_i$ was rejected by some line $H_i\ne J$
+through it. There are at most $q^k$ ways to assign these witnesses.
+Linearity implies that the $H_i$ in any one assignment are distinct.
+
+Fix such an assignment, and let $C$ consist of the points outside $J$
+that belong to two or more of the $H_i$. Each pair of witnesses has at
+most one common point, so $|C|\le\binom{k}{2}$. Each $H_i$ contains
+at most $k-1$ points of $C$. The sets $H_i\setminus(J\cup C)$ are disjoint,
+and their sizes $n_i$ lie between $q+1-k$ and $q$. Thus $n_i\ge(q+1)/2$.
+Condition also on $A\cap C$. The sampled counts $X_i$ in those
+disjoint sets are now independent with laws $\Bin(n_i,p)$, and
+\[
+ h_A(H_i)=X_i+w_i,\qquad w_i=1+|A\cap C\cap H_i|.
+\]
+Given all of $A$, the probability that $H_i$ rejects $x_i$ is
+$(h_A(H_i)-t)_+/h_A(H_i)$ and these choices are independent. Each
+denominator may be replaced by $t$ for an upper bound. Averaging first over
+the private counts $X_i$ and using \eqref{eq:three}, we obtain the conditional
+bound $(A_0/t)^k\exp(\sum_i w_i)$ for this assignment.
+
+It remains to average over the shared points. If $z\in C$ belongs to $m_z$
+witness lines, its contribution to $\sum_i w_i$ is $m_z$ whenever $z\in A$.
+With only $A\cap J$ fixed, the choices on $C$ are independent, whence
+\[
+ \E\exp\Bigl(\sum_i w_i\Bigr)
+ =\ee^k\prod_{z\in C}\bigl(1+p(\ee^{m_z}-1)\bigr)
+ \le \exp\bigl(k+pk^2\ee^k\bigr).
+\]
+Here $pk^2\ee^k\le (L^3/16)\exp(-3L/4)\le4\ee^{-3}<1/4$.
+The middle expression decreases for $L\ge4$. A union bound over
+assignments and $qA_0\le\ee^{-64}$ therefore give
+\begin{equation}\label{eq:witness}
+ \Pr(S_0\cap J=\varnothing\mid A\cap J)
+ \le\ee^{1/4}\rho^{\min(s,K)},\qquad \rho=\ee^{-63}/t,\quad s\le t .
+\end{equation}
+For $k=0$ the empty assignment just gives the trivial bound.
+
+The initial count $s$ has law $\Bin(q+1,p)$. For $s>t$ bound the
+conditional probability by one. Since
+$\rho^{\min(s,K)}\le\rho^s+\rho^K$, \eqref{eq:three} and
+the binomial generating function yield
+\[
+ \Pr(S_0\cap J=\varnothing)
+ \le A_0+\ee^{1/4}\bigl((1-p+p\rho)^{q+1}+\rho^K\bigr).
+\]
+The first term in parentheses is at most $\exp(-L+L\rho)
+\le16/(15q)$, since $t\ge L$ and $L\rho\le1/16$. Also
+$K\ge L/8$ for $L\ge4$, so $\rho^K\le q^{-7}\le1/(64q)$.
+Using $\ee^{1/4}<4/3$ gives the stated $3/(2q)$.
+\end{proof}
+
+\section{Repair within the same cap}\label{sec:repair}
+For a set $S$ of load at most $t$ on every line, put
+\[
+ M(S)=|\{J\in\F:h_S(J)=0\}|,\qquad
+ \Phi(S)=\sum_{H\in\F}4^{h_S(H)-t}.
+\]
+A line of load $t$ has weight one. The total weight controls both how
+many points on an empty line are forbidden and how expensive it is to use
+one of the other points.
+
+\begin{lemma}\label{lem:seed}
+There is a choice of $S_0$ such that
+$M(S_0)\le8q$ and $\Phi(S_0)\le20q\ee^{-64}$.
+\end{lemma}
+\begin{proof}
+Write $N=|\F|\le2q^2$. Proposition~\ref{prop:empty} gives
+$\E M(S_0)\le3q$. Each final load is at most $\min(h_A(H),t)$, so
+\eqref{eq:three} gives $\E\Phi(S_0)\le4NA_0\le8q\ee^{-64}$.
+The nonnegative quantity
+\[
+ M(S_0)/(8q)+\Phi(S_0)/(20q\ee^{-64})
+\]
+has expectation at most $3/8+8/20<1$. An outcome with sum less than one
+meets both requirements simultaneously.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:family}]
+Start with a set supplied by Lemma~\ref{lem:seed}. At a stage with
+$\Phi(S)<q/2$, take an empty line $J$. Fewer than $q/2$ lines have load
+$t$, and each meets $J$ in at most one point. At least $q/2$ points of
+$J$ can therefore be added without exceeding the cap. Call these points
+safe. Since each $H\ne J$ meets $J$ at most once, we have
+\[
+ \sum_{x\ \mathrm{safe}}\ \sum_{\substack{H\ni x\\H\ne J}}4^{h_S(H)-t}\le\Phi(S).
+\]
+Choose a safe point $x$ for which the inner sum is at most $2\Phi(S)/q$.
+Every line through $x$ has its weight multiplied by four. Accounting for
+the contribution of the chosen empty line separately gives
+\begin{equation}\label{eq:repair}
+ \Phi(S\cup\{x\})\le (1+6/q)\Phi(S)+3\cdot4^{-t}.
+\end{equation}
+This step hits $J$ and preserves every earlier hit.
+
+After $j\le8q$ such steps, iteration of \eqref{eq:repair} gives
+\[
+ \Phi(S_j)\le (1+6/q)^j\bigl(\Phi(S_0)+3j\,4^{-t}\bigr)
+ \le \ee^{48}\bigl(20q\ee^{-64}+24q\,4^{-t}\bigr)
+ \le 44q\ee^{-16}<q/2 .
+\]
+We used $t\ge64$ and $4^{-64}<\ee^{-64}$. This inequality keeps the
+next step available as long as an empty line remains. Each step reduces
+$M$ by at least one, so all lines are hit after at most $8q$ steps and
+all loads are still at most $t$.
+\end{proof}
+
+\section*{Statements and declarations}
+\noindent\textbf{Data and code availability.}
+The proof uses no empirical data. The GitHub repository
+\href{\formalrepo/tree/\proofrev}{\nolinkurl{Heinz1729/erdos1159-shallow-blocking}}
+(commit \texttt{bf00c95}) contains the Lean~4.8.0 formalization, its pinned
+mathlib dependency, and instructions for checking the theorem on mathlib's
+finite projective planes. The
+declaration is
+\href{\formalrepo/blob/\proofrev/lean/FullTheorem.lean\#L45}
+{\texttt{Erdos1159.projectivePlane\_logarithmic\_blocking}}.
+The \href{\formalrepo/blob/\proofrev/checks/Universal-bound-replay.txt}
+{kernel replay log} covers 202 project declarations, including 161 theorems.
+An earlier \href{https://github.com/WoshuaJolk/jig-verifier/blob/edcfbc844e038d6613e1132b51b7f6eb8293d561/Submissions/Erdos1159LogarithmicBlocking/Counting.lean\#L471-L496}
+{Lean proof by savcab} gives a universal logarithmic bound of
+$32(\lfloor\log_2(2(q^2+q+1))\rfloor+1)$.
+
+\smallskip\noindent\textbf{Use of artificial intelligence.}
+A human directed the research question and set the constraints.
+OpenAI language models contributed to developing the mathematical argument,
+writing the Lean formalization and preparing the manuscript.
+
+\begin{thebibliography}{9}
+\bibitem{AL} Abbott, H.~L., Liu, A.:
+Property $B(s)$ and projective planes.
+\emph{Ars Combin.} \textbf{20}, 217--220 (1985).
+\bibitem{AGY} Asgarli, S., Ghioca, D., Yip, C.~H.:
+Blocking sets from a union of plane curves.
+\emph{Des. Codes Cryptogr.} \textbf{94}, article 217 (2026).
+\url{https://doi.org/10.1007/s10623-026-01958-z}
+\bibitem{Boros} Boros, E.:
+$\mathrm{PG}(2,p^s)$, $p>2$, has property $B(p+2)$.
+\emph{Ars Combin.} \textbf{25}, 111--113 (1988).
+\bibitem{ESS} Erd\H{o}s, P., Silverman, R., Stein, A.:
+Intersection properties of families containing sets of nearly the same size.
+\emph{Ars Combin.} \textbf{15}, 247--259 (1983).
+\href{https://www.renyi.hu/~p_erdos/1983-07.pdf}{Author's archive}.
+\end{thebibliography}
+\end{document}
