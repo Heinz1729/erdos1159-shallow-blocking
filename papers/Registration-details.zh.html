@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>射影平面中第二层点的逐步复用</title>
+<style>
+:root{font-family:"Noto Serif CJK SC","Songti SC","Microsoft Yahei",serif;color:#1f2930;background:#faf9f5}
+body{max-width:49rem;margin:3rem auto;padding:0 1.3rem 3rem;font-size:17px;line-height:1.9}
+h1,h2{line-height:1.4;color:#172d3a}h1{font-size:2rem}h2{margin-top:2rem;font-size:1.35rem}
+.eq{margin:1rem 0;padding:.45rem 1rem;border-left:3px solid #93aaa2;background:#f1f3ef;overflow-wrap:anywhere}
+code{font-size:.88em}a{color:#175969}small{color:#526066}
+@media print{body{background:white;margin:0 auto;font-size:11pt}h2{break-after:avoid}}
+</style><body><article>
+<h1>射影平面中第二层点的逐步复用</h1>
+<p>设第一层配对已经选好，且已知道哪些指定直线仍然空。可以给正比例的第二层点各分配许多条新命中的线，使不同点的任务两两不交。这一结论对每一个超线性的任务族成立。令登记点数达到 <i>q</i>−<i>o</i>(<i>q</i>) 后，每点仍能首次登记至少 (<i>e</i><sup>−1</sup>−<i>o</i>(1))|<i>H</i>|/<i>q</i> 条任务，核心遗漏至多 (<i>e</i><sup>−1</sup>+<i>o</i>(1))|<i>H</i>|。单靠这套选点规则，剩余任务数的保证仍与初始任务数同阶。</p>
+<h2>1　从实际漏线出发</h2>
+<p>在任意 <i>q</i> 阶有限射影平面中选一条无穷远线及线上两个不同的点。相应的横、竖平行类把仿射部分标成 <i>q</i> 行、<i>q</i> 列。其余每条仿射直线在每一行、每一列各过一点，可以视作一个置换图。不同直线的仿射部分至多交一点。整个论证允许非 Desargues 平面。</p>
+<p><b>定理。</b> 固定实数 0 &lt; λ &lt; 1。设每行、每列的历史禁用点至多 <i>g</i>(<i>q</i>) 个，其中 <i>g</i>(<i>q</i>)/<i>q</i>→0。任给横竖两类以外的任务线族 <i>H</i>，记 <i>m</i>=|<i>H</i>|。设 <i>m</i>≥<i>h</i>(<i>q</i>) 且 <i>h</i>(<i>q</i>)/<i>q</i>→∞。记</p>
+<div class="eq">η = (<i>h</i>(<i>q</i>)/<i>q</i>)<sup>−1/4</sup>，　<i>s</i> = ⌊λ<i>q</i>⌋，　β = (1−λ)/2。</div>
+<p>对一切充分大的 <i>q</i>，存在由 <i>q</i> 个全新仿射点组成的第二层 <i>A</i>，每行每列各一点。每条射影直线在 <i>A</i> 中均有至多 <i>o</i>(ln <i>q</i>) 个点，上界对同阶平面与任务族一致。<i>A</i> 中有依次选出的 <i>s</i> 个核心点；记它们组成的集合为 <i>C</i>。每个 <i>p</i>∈<i>C</i> 命中一族 <i>W</i><sub>p</sub>⊆<i>H</i>，各族两两不交。先写一个便于看出量级的下界</p>
+<div class="eq">|<i>W</i><sub>p</sub>| ≥ (1−η)β<i>m</i>/<i>q</i>。</div>
+<p>可取 <i>W</i><sub>p</sub> 为选择 <i>p</i> 时实际首次命中的全部任务。在前 <i>i</i> 点之后仍未命中的任务数记为 <i>r</i><sub>i</sub>，则每一步和最终核心都有界</p>
+<div class="eq">|( <i>q</i> (<i>r</i><sub>i</sub>−<i>r</i><sub>i+1</sub>) − <i>r</i><sub>i</sub> )| ≤ η<i>r</i><sub>i</sub>，<br>
+(1−(1+η)/<i>q</i>)<sup><i>s</i></sup><i>m</i> ≤ <i>r</i><sub><i>s</i></sub> ≤ exp(−(1−η)<i>s</i>/<i>q</i>) <i>m</i>。</div>
+<p>在精确的每点下界中，可以把 (1−η)β 换成 <i>u</i>=(1−η) exp[−(<i>s</i>/<i>q</i>)(1+η)/(1−(1+η)/<i>q</i>)]。这来自 |<i>W</i><sub>p</sub>| ≥ (1−η)<i>r</i><sub><i>s</i></sub>/<i>q</i> 以及实数不等式 ln(1−<i>x</i>)≥−<i>x</i>/(1−<i>x</i>)。<i>u</i> 和上式右侧系数都趋于 <i>e</i><sup>−λ</sup>。补全后遗漏的任务均在核心的漏线中。如果 <i>m</i> 是 <i>q</i><sup>1+ε</sup> 的量级，每个核心点就能登记 Ω<sub>λ</sub>(<i>q</i><sup>ε</sup>) 条真漏线。第一层及已撤去点均可加入历史禁用集。只要每轴的历史总量仍是 <i>o</i>(<i>q</i>)，任务线可以经过这些禁用点。</p>
+<h2>2　可选位置来自点线二阶矩</h2>
+<p>对当前漏线族 <i>R</i>，令 <i>r</i>=|<i>R</i>|，<i>d</i>(<i>z</i>) 为通过格点 <i>z</i> 的当前漏线数。逐线计数得到 ∑<sub><i>z</i></sub><i>d</i>(<i>z</i>)=<i>qr</i>。有序异线对至多共享一个格点，所以 ∑<sub><i>z</i></sub> <i>d</i>(<i>z</i>)² ≤ <i>r</i>(<i>r</i>+<i>q</i>)。展开平方即得</p>
+<div class="eq">∑<sub><i>z</i></sub> (<i>q d</i>(<i>z</i>)−<i>r</i>)² ≤ <i>q</i>³<i>r</i>。</div>
+<p>因而违反 |<i>qd</i>(<i>z</i>)−<i>r</i>|≤η<i>r</i> 的位置至多 <i>q</i>³/(η²<i>r</i>) 个。这是标准的设计关联二阶矩现象，有关区组设计的关联界可参阅 Lund 与 Saraf 的论文。<a href="https://arxiv.org/abs/1407.7513">Incidence Bounds for Block Designs</a></p>
+<p>已选 <i>j</i> 个互不同行、互不同列的点时，剩下 (<i>q</i>−<i>j</i>)² 个未占行列交叉的位置。历史禁用点总数至多 <i>qg</i>=<i>o</i>(<i>q</i>²)。在 <i>r</i>≥β<i>m</i> 的范围内，异常点的数目也是 <i>o</i>(<i>q</i>²)，因为 η²<i>m</i>/<i>q</i> ≥ √(<i>h</i>(<i>q</i>)/<i>q</i>)→∞。所以到第 ⌊λ<i>q</i>⌋ 步仍有至少 <i>c</i><sub>λ</sub><i>q</i>² 个同时满足所有条件的位置。</p>
+<h2>3　每线峰值与真正的新增命中</h2>
+<p>对所有非轴线同时维护势函数 Φ=∑<sub>ℓ</sub><i>w</i><sup>|<i>S</i>∩ℓ|</sup>，其中 <i>S</i> 为已选核心。若合格格点至少 <i>bq</i> 个，每条线至多经过其中 <i>q</i> 个，故某个合格点通过的直线权重和至多 Φ/<i>b</i>。取这个格点，势函数至多乘以 1+(<i>w</i>−1)/<i>b</i>。取 <i>b</i> 与 <i>q</i> 同阶、<i>w</i> 与 ln <i>q</i>/ln ln <i>q</i> 同阶。迭代 <i>s</i> 次后势函数至多为 <i>q</i>² exp(<i>O</i><sub>λ</sub>(<i>w</i>))。与 <i>w</i><sup><i>K</i></sup> 比较得到核心上所有线峰值 <i>K</i>=<i>O</i><sub>λ</sub>(ln <i>q</i>/ln ln <i>q</i>)。</p>
+<p>取点后将所有穿过该点的当前任务一次删除。由合格条件，<i>r</i><sub>j+1</sub> 介于 <i>r</i><sub>j</sub>(1−(1+η)/<i>q</i>) 和 <i>r</i><sub>j</sub>(1−(1−η)/<i>q</i>) 之间。伯努利不等式给出 (1−(1+η)/<i>q</i>)<sup><i>s</i></sup> ≥ 1−<i>s</i>(1+η)/<i>q</i> ≥ β，从而上一步所需的下界 <i>r</i>≥β<i>m</i> 由归纳成立。每个位置登记其实际删除的直线，登记量下界与两两不交性随之得到。</p>
+<p>最后冻结核心，把其余未占行与未占列匹配。现有的带禁位补全引理 <code>Colored.fill</code> 接受如下有限证书：每轴禁位数 ≤<i>g</i>，核心大小 <i>s</i>，监控非轴线数 ≤<i>q</i>²，正整数 <i>c,k</i> 满足 2<i>g</i>+<i>s</i>≤<i>q</i>、<i>c+k</i>+2<i>g</i>+<i>s</i>≤<i>q</i>+1、<i>q</i>² binom(<i>q,k</i>)&lt;<i>c</i><sup><i>k</i></sup>。该引理给出避开禁位的全置换，在核心峰值上仅需再加 <i>k</i>。取 <i>c</i> 为 <i>q</i> 的充分小固定比例，<i>k</i> 与 ln <i>q</i>/ln ln <i>q</i> 同阶，上述证书对充分大的 <i>q</i> 成立。核心上的旧任务始终保留。此处只需势函数与几何计数，不用假定漏线是独立随机直线。</p>
+<h2>4　几乎全层的首次登记</h2><p>取 λ 逐渐趋于 1。具体地，对每个整数 <i>j</i>≥0，记 τ<sub><i>j</i></sub>=1/(<i>j</i>+2)，在上面定理中固定 λ=1−τ<sub><i>j</i></sub>/2。对充分大的 <i>q</i>，峰值除以 ln <i>q</i> 至多 τ<sub><i>j</i></sub>，核心大小至少 (1−τ<sub><i>j</i></sub>)<i>q</i>，每点新登记量至少 (<i>e</i><sup>−1</sup>−τ<sub><i>j</i></sub>)<i>m</i>/<i>q</i>，漏线至多 (<i>e</i><sup>−1</sup>+τ<sub><i>j</i></sub>)<i>m</i>。因为 <i>e</i><sup>−λ</sup>−<i>e</i><sup>−1</sup>≤1−λ，所有误差可同时满足。令 <i>N</i><sub><i>j</i></sub> 是使这四项条件都成立的阈值。每阶 <i>q</i> 取满足 <i>j</i>≤<i>q</i> 且 <i>N</i><sub><i>j</i></sub>≤<i>q</i> 的最大 <i>j</i>，该值趋于无穷。于是存在只依赖于历史及任务密度界的误差函数 τ(<i>q</i>)→0，四项结论对于所有足够大的阶数、同阶的所有平面和所有合格任务族同时成立。这里“两两不交”修饰各点的任务清单，同一几何直线以后仍可被其他点再次命中。</p><h2>5　固定幂次节省需要多少额外收益</h2>
+<p>任取一段依次补点的过程，以 <i>r</i><sub>i</sub> 记剩余任务数。假设 <i>r</i><sub>i</sub>≥<i>L</i>&gt;<i>Q</i>，每点至多消去 <i>Q</i> 条当前任务。令 <i>a</i><sub>i</sub> = <i>q</i>(<i>r</i><sub>i</sub>−<i>r</i><sub>i+1</sub>)/<i>r</i><sub>i</sub>，即实际收益相对于当前平均点度的倍数。若 <i>r</i><sub>n</sub>≤<i>r</i><sub>0</sub><i>q</i><sup>−γ</sup>，则</p>
+<div class="eq">∑<sub><i>i</i>&lt;<i>n</i></sub> <i>a</i><sub>i</sub> ≥ (1−<i>Q</i>/<i>L</i>) γ <i>q</i> ln <i>q</i>。</div>
+<p>事实上，每次删除比例 <i>x</i>≤<i>Q</i>/<i>L</i>，而 −ln(1−<i>x</i>) ≤ <i>x</i>/(1−<i>Q</i>/<i>L</i>)。沿过程求和便得到上式。若 <i>n</i>≤<i>q</i>，且在超线性阈值附近考虑首次穿越（一次至多降低 <i>Q</i>≤<i>q</i>+1），则 <i>Q</i>/<i>L</i>→0。固定 γ 所需的平均倍数至少为 (γ−<i>o</i>(1))ln <i>q</i>。本构造刻意选取接近当前平均度的格点，所得核心只有 <i>a</i><sub>i</sub>≈1。若要接上要求样本具有幂次节省的全局定理，仍须证明足够多样本有一批峰值和轴冲突都可控、归一收益总量高得多的点。</p>
+<h2>6　形式化对应</h2>
+<p><code>SampleVariance.variance</code> 对应二阶矩（下列代码统一使用命名空间 <code>Erdos1159.SampleReuse</code>，此处及各段均以文件名定位）。<code>SampleProductive.lean</code> 中的 <code>Trace</code>、<code>true_residual</code>、<code>assignments</code>、<code>productive</code> 记录逐步首次命中。<code>SampleFull.completed</code> 保留登记点并补全。<code>SampleRate.schedule</code>、<code>SampleBudget.parameters</code> 给出阈值与渐近控制，<code>SampleLimit.registered_limit</code> 打包网格定理，<code>SamplePlane.physical_registered</code> 转回真实射影点与直线。<code>SampleOwnership.lean</code> 证明每点的锐化下界，<code>SampleDiagonal.physical_nearly_all</code> 将四项误差一并收至零。必要收益不等式位于 <code>SampleHazard.polynomial_gain</code>。</p>
+</article></body></html>

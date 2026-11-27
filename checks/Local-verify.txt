@@ -1,0 +1,481 @@
+⚠ [1/2288] Fetched proofwidgets:optRelease
+info: proofwidgets: wanted prebuilt release, but no tag found for revision
+warning: failed to fetch cloud release; falling back to local build
+ℹ [1051/2288] Replayed RedeiBarrier
+info: .\.\.\.\RedeiBarrier.lean:143:0: 'Erdos1159.Sublog.small_blocker_cap' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [1052/2288] Replayed PatchCover
+info: .\.\.\.\PatchCover.lean:216:0: 'Erdos1159.PatchCover.patch_permutation' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PatchCover.lean:217:0: 'Erdos1159.PatchCover.add_graph' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PatchCover.lean:218:0: 'Erdos1159.PatchCover.patch_two' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PatchCover.lean:219:0: 'Erdos1159.PatchCover.monitor_stability' depends on axioms: [propext, Quot.sound, Classical.choice]
+⚠ [1054/2288] Replayed NibbleCompletion
+warning: .\.\.\.\NibbleCompletion.lean:52:17: unused variable `f`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\NibbleCompletion.lean:177:12: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: .\.\.\.\NibbleCompletion.lean:185:0: 'Erdos1159.NibbleCompletion.switch_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleCompletion.lean:186:0: 'Erdos1159.NibbleCompletion.joint_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleCompletion.lean:187:0: 'Erdos1159.NibbleCompletion.shallow_completion' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleCompletion.lean:241:0: 'Erdos1159.NibbleCompletion.shallow_two_completions' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [1055/2288] Replayed NibbleGain
+info: .\.\.\.\NibbleGain.lean:171:0: 'Erdos1159.NibbleGain.three_switch' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleGain.lean:172:0: 'Erdos1159.NibbleGain.miss_line' depends on axioms: [propext, Quot.sound, Classical.choice]
+⚠ [1056/2288] Replayed NibbleAdaptive
+warning: .\.\.\.\NibbleAdaptive.lean:115:10: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\NibbleAdaptive.lean:149:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\.\NibbleAdaptive.lean:153:0: 'Erdos1159.NibbleAdaptive.extract' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleAdaptive.lean:154:0: 'Erdos1159.NibbleAdaptive.misses_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleAdaptive.lean:155:0: 'Erdos1159.NibbleAdaptive.peaks_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleAdaptive.lean:156:0: 'Erdos1159.NibbleAdaptive.shallow_gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleAdaptive.lean:210:0: 'Erdos1159.NibbleAdaptive.adaptive_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleAdaptive.lean:270:0: 'Erdos1159.NibbleAdaptive.order101' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [1057/2288] Replayed GeometryPair
+info: .\.\.\.\GeometryPair.lean:287:0: 'Erdos1159.GeometryPair.geometric_order101' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2161/2288] Replayed Tilt
+info: .\.\.\.\Tilt.lean:63:0: 'Erdos1159.binomial_exp_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Tilt.lean:99:0: 'Erdos1159.weighted_binomial_tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2162/2288] Replayed Atom
+info: .\.\.\.\Atom.lean:167:0: 'Erdos1159.binomial_atom_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Atom.lean:246:0: 'Erdos1159.tilted_binomial_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Atom.lean:247:0: 'Erdos1159.sum_damped_excess_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Atom.lean:337:0: 'Erdos1159.line_atom_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Atom.lean:338:0: 'Erdos1159.excess_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Atom.lean:440:0: 'Erdos1159.tail_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Atom.lean:441:0: 'Erdos1159.cap_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Atom.lean:458:0: 'Erdos1159.binomial_line_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2163/2288] Replayed Potential
+info: .\.\.\.\Potential.lean:63:0: 'Erdos1159.SparsePotential.choose_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2164/2288] Replayed Repair
+info: .\.\.\.\Repair.lean:160:0: 'Erdos1159.SparseRepair.repair' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Repair.lean:161:0: 'Erdos1159.SparseRepair.capped' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2165/2288] Replayed GridRepair
+info: .\.\.\.\GridRepair.lean:96:0: 'Erdos1159.GridRepair.graph_card' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\GridRepair.lean:97:0: 'Erdos1159.GridRepair.two_clashes' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\GridRepair.lean:98:0: 'Erdos1159.GridRepair.shallow_partial_matching' depends on axioms: [propext, Quot.sound, Classical.choice]
+⚠ [2166/2288] Replayed HistoryWindows
+warning: .\.\.\.\HistoryWindows.lean:63:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\.\HistoryWindows.lean:119:0: 'Erdos1159.HistoryWindows.window_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2167/2288] Replayed HandoffAnchors
+info: .\.\.\.\HandoffAnchors.lean:104:0: 'Erdos1159.Handoff.batch_full' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2168/2288] Replayed HandoffBatch
+info: .\.\.\.\HandoffBatch.lean:135:0: 'Erdos1159.Handoff.weighted_first' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\HandoffBatch.lean:136:0: 'Erdos1159.Handoff.adaptive_handoff' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2169/2288] Replayed HistoryHeavy
+info: .\.\.\.\HistoryHeavy.lean:95:0: 'Erdos1159.HistoryHeavy.heavy_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2170/2288] Replayed HistoryRepair
+info: .\.\.\.\HistoryRepair.lean:85:0: 'Erdos1159.HistoryRepair.arbitrary_tasks' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2171/2288] Replayed GeometryAdaptive
+info: .\.\.\.\GeometryAdaptive.lean:110:0: 'Erdos1159.GeometryAdaptive.adaptive_points' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2172/2288] Replayed HistoryGeometry
+info: .\.\.\.\HistoryGeometry.lean:49:0: 'Erdos1159.HistoryGeometry.arbitrary_history' depends on axioms: [propext, Quot.sound, Classical.choice]
+⚠ [2173/2288] Replayed NibbleLimit
+warning: .\.\.\.\NibbleLimit.lean:47:9: unused variable `wpos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\NibbleLimit.lean:127:7: unused variable `np`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\NibbleLimit.lean:132:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\NibbleLimit.lean:140:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\.\NibbleLimit.lean:156:0: 'Erdos1159.NibbleLimit.cap_sublog' depends on axioms: [Quot.sound, propext, Classical.choice]
+info: .\.\.\.\NibbleLimit.lean:157:0: 'Erdos1159.NibbleLimit.pair_factor_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: .\.\.\.\NibbleLimit.lean:169:7: unused variable `np`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\NibbleLimit.lean:216:49: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+info: .\.\.\.\NibbleLimit.lean:239:0: 'Erdos1159.NibbleLimit.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2174/2288] Replayed NibbleRatio
+warning: .\.\.\.\NibbleRatio.lean:28:7: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\NibbleRatio.lean:60:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\.\NibbleRatio.lean:66:0: 'Erdos1159.NibbleRatio.adaptive_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\NibbleRatio.lean:97:0: 'Erdos1159.NibbleRatio.asymptotic_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2175/2288] Replayed HistoryLimit
+warning: .\.\.\.\HistoryLimit.lean:24:58: `mul_div_cancel'` has been deprecated, use `mul_div_cancel₀` instead
+warning: .\.\.\.\HistoryLimit.lean:62:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\HistoryLimit.lean:102:9: unused variable `np`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\HistoryLimit.lean:106:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\.\HistoryLimit.lean:116:0: 'Erdos1159.HistoryLimit.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: .\.\.\.\HistoryLimit.lean:155:9: unused variable `np`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\HistoryLimit.lean:159:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\.\HistoryLimit.lean:170:0: 'Erdos1159.HistoryLimit.fractional_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: .\.\.\.\HistoryLimit.lean:212:9: unused variable `pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: .\.\.\.\HistoryLimit.lean:239:0: 'Erdos1159.HistoryLimit.arbitrary_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: .\.\.\.\HistoryLimit.lean:291:69: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\HistoryLimit.lean:281:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\HistoryLimit.lean:307:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\.\HistoryLimit.lean:309:0: 'Erdos1159.HistoryLimit.power_cutoff' depends on axioms: [Quot.sound, propext, Classical.choice]
+info: .\.\.\.\HistoryLimit.lean:334:0: 'Erdos1159.HistoryLimit.sublog_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2177/2288] Replayed SparseGainCore
+info: .\.\.\.\SparseGainCore.lean:74:0: 'Erdos1159.PencilKernel.kernel' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\SparseGainCore.lean:75:0: 'Erdos1159.PencilKernel.center_supported' depends on axioms: [propext, Quot.sound]
+ℹ [2178/2288] Replayed SparseGainCover
+info: .\.\.\.\SparseGainCover.lean:62:0: 'Erdos1159.PencilKernel.partial_cover' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2179/2288] Replayed Parameters
+info: .\.\.\.\Parameters.lean:148:0: 'Erdos1159.Parameters.A0_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Parameters.lean:149:0: 'Erdos1159.Parameters.collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Parameters.lean:150:0: 'Erdos1159.Parameters.rho_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2180/2288] Replayed EmptyNumeric
+info: .\.\.\.\EmptyNumeric.lean:164:0: 'Erdos1159.Parameters.empty_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2181/2288] Replayed Estimates
+info: .\.\.\.\Estimates.lean:129:0: 'Erdos1159.sampling_tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Estimates.lean:130:0: 'Erdos1159.trimming_probability_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Estimates.lean:131:0: 'Erdos1159.collision_mgf_le' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Estimates.lean:132:0: 'Erdos1159.correction_mgf_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Estimates.lean:133:0: 'Erdos1159.repair_union_factor_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2184/2288] Replayed RepairPotential
+info: .\.\.\.\RepairPotential.lean:49:0: 'Erdos1159.exists_low_cost_repair' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\RepairPotential.lean:72:0: 'Erdos1159.iterate_repair_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2185/2288] Replayed PlaneRepair
+warning: .\.\.\.\PlaneRepair.lean:215:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\PlaneRepair.lean:234:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\.\PlaneRepair.lean:254:0: 'Erdos1159.Plane.complete_repair' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2187/2288] Replayed Geometry
+info: .\.\.\.\Geometry.lean:118:0: 'Erdos1159.distinct_witness_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Geometry.lean:119:0: 'Erdos1159.private_pairwise_disjoint' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Geometry.lean:120:0: 'Erdos1159.selected_private_loss' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Geometry.lean:121:0: 'Erdos1159.repair_lines' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2188/2288] Replayed Trim
+info: .\.\.\.\Trim.lean:475:0: 'Erdos1159.Trim.mark_fraction' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Trim.lean:476:0: 'Erdos1159.Trim.witness_mark_probability' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Trim.lean:477:0: 'Erdos1159.Trim.empty_bound_from_fixed_witness' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\Trim.lean:478:0: 'Erdos1159.Trim.plane_seed' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2189/2288] Replayed LocalLineBounds
+info: .\.\.\.\LocalLineBounds.lean:46:0: 'Erdos1159.Parameters.private_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\LocalLineBounds.lean:47:0: 'Erdos1159.Parameters.full_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\LocalLineBounds.lean:48:0: 'Erdos1159.Parameters.full_clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2191/2288] Replayed HistoryVariance
+info: .\.\.\.\HistoryVariance.lean:86:0: 'Erdos1159.HistoryVariance.history_tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2192/2288] Replayed HistorySpectral
+info: .\.\.\.\HistorySpectral.lean:45:0: 'Erdos1159.HistorySpectral.spectral_exchange' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2193/2288] Replayed HistoryThreshold
+info: .\.\.\.\HistoryThreshold.lean:145:0: 'Erdos1159.HistoryThreshold.fixed_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HistoryThreshold.lean:146:0: 'Erdos1159.HistoryThreshold.adaptive_threshold' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2194/2288] Replayed HistorySpectralThreshold
+info: .\.\.\.\HistorySpectralThreshold.lean:110:0: 'Erdos1159.HistorySpectralThreshold.spectral_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2195/2288] Replayed PermanentTask
+info: .\.\.\.\PermanentTask.lean:117:0: 'Erdos1159.PermanentTask.avoid_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PermanentTask.lean:118:0: 'Erdos1159.PermanentTask.private_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+⚠ [2196/2288] Replayed PermanentTail
+warning: .\.\.\.\PermanentTail.lean:40:10: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: .\.\.\.\PermanentTail.lean:47:0: 'Erdos1159.Permanent.full_tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2197/2288] Replayed ProtectedTurn
+info: .\.\.\.\ProtectedTurn.lean:41:0: 'Erdos1159.ProtectedTurn.exchange' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2198/2288] Replayed SpectralMain
+info: .\.\.\.\SpectralMain.lean:59:0: 'Erdos1159.SpectralMain.with_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\SpectralMain.lean:88:0: 'Erdos1159.SpectralMain.projective_history_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2223/2288] Replayed ArcStability
+info: .\.\.\.\ArcStability.lean:64:0: 'Erdos1159.ArcMoments.stable_holes' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\ArcStability.lean:65:0: 'Erdos1159.ArcMoments.parity_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2224/2288] Replayed ArcFrame
+info: .\.\.\.\ArcFrame.lean:84:0: 'Erdos1159.ArcFrame.disjoint_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2226/2288] Replayed HardFamily
+info: .\.\.\.\HardFamily.lean:75:0: 'Erdos1159.HardFamily.thinning' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\HardFamily.lean:156:0: 'Erdos1159.HardFamily.robust_power' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\HardFamily.lean:157:0: 'Erdos1159.HardFamily.hard_sample' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\HardFamily.lean:206:0: 'Erdos1159.HardFamily.robust_log' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\HardFamily.lean:232:0: 'Erdos1159.HardFamily.fixed_saving' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\HardFamily.lean:266:0: 'Erdos1159.HardFamily.reverse_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2227/2288] Replayed CollisionCount
+info: .\.\.\.\CollisionCount.lean:102:0: 'Erdos1159.Collisions.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\CollisionCount.lean:103:0: 'Erdos1159.Collisions.hyperoval_identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2228/2288] Replayed HandoffPlane
+info: .\.\.\.\HandoffPlane.lean:124:0: 'Erdos1159.Handoff.plane_handoff' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2229/2288] Replayed HandoffLimit
+info: .\.\.\.\HandoffLimit.lean:66:0: 'Erdos1159.Handoff.witness_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HandoffLimit.lean:67:0: 'Erdos1159.Handoff.completed_cap_sublog' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2230/2288] Replayed ColoredBudget
+info: .\.\.\.\ColoredBudget.lean:69:0: 'Erdos1159.Colored.uniform_budgets' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2231/2288] Replayed SparseGainFull
+info: .\.\.\.\SparseGainFull.lean:124:0: 'Erdos1159.PencilKernel.clustered_full_cover' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2233/2288] Replayed ColoredPair
+info: .\.\.\.\ColoredPair.lean:131:0: 'Erdos1159.Colored.from_colors' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2234/2288] Replayed KernelColor
+info: .\.\.\.\KernelColor.lean:162:0: 'Erdos1159.KernelColor.split' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2235/2288] Replayed ColoredMain
+info: .\.\.\.\ColoredMain.lean:42:0: 'Erdos1159.Colored.core_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2236/2288] Replayed ColoredPlane
+info: .\.\.\.\ColoredPlane.lean:143:0: 'Erdos1159.Colored.plane_core_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2237/2288] Replayed ColoredThreshold
+info: .\.\.\.\ColoredThreshold.lean:59:0: 'Erdos1159.Colored.plane_core_threshold' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\ColoredThreshold.lean:60:0: 'Erdos1159.Colored.total_load_sublog' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2238/2288] Replayed CoreFrequency
+info: .\.\.\.\CoreFrequency.lean:58:0: 'Erdos1159.CoreFrequency.frequency' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\CoreFrequency.lean:79:0: 'Erdos1159.CoreFrequency.approximate_frequency' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2239/2288] Replayed DirectionAlgebra
+info: .\.\.\.\DirectionAlgebra.lean:51:0: 'Erdos1159.DirectionReuse.additive_fibers' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2241/2288] Replayed DirectionPatch
+info: .\.\.\.\DirectionPatch.lean:107:0: 'Erdos1159.DirectionReuse.perturbed' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\DirectionPatch.lean:108:0: 'Erdos1159.DirectionReuse.direction_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2242/2288] Replayed DirectionDefect
+info: .\.\.\.\DirectionDefect.lean:87:0: 'Erdos1159.DirectionReuse.singleton_defect' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\DirectionDefect.lean:88:0: 'Erdos1159.DirectionReuse.perturbed_defect' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2243/2288] Replayed DirectionSample
+info: .\.\.\.\DirectionSample.lean:54:0: 'Erdos1159.DirectionReuse.cap_patch' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\DirectionSample.lean:55:0: 'Erdos1159.DirectionReuse.sample_obstruction' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2244/2288] Replayed DirectionTransfer
+info: .\.\.\.\DirectionTransfer.lean:60:0: 'Erdos1159.DirectionReuse.template_sample_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2246/2288] Replayed FullTheorem
+info: .\.\.\.\FullTheorem.lean:70:0: 'Erdos1159.projectivePlane_logarithmic_blocking' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2247/2288] Replayed HandoffThreshold
+info: .\.\.\.\HandoffThreshold.lean:102:0: 'Erdos1159.Handoff.threshold_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2248/2288] Replayed HandoffCapacity
+info: .\.\.\.\HandoffCapacity.lean:70:0: 'Erdos1159.Handoff.exact_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2249/2288] Replayed HandoffFinite
+info: .\.\.\.\HandoffFinite.lean:82:0: 'Erdos1159.Handoff.numerical_5000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HandoffFinite.lean:83:0: 'Erdos1159.Handoff.plane_4096' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2250/2288] Replayed HandoffMixed
+info: .\.\.\.\HandoffMixed.lean:80:0: 'Erdos1159.Handoff.mixed_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2251/2288] Replayed SampleVariance
+info: .\.\.\.\SampleVariance.lean:109:0: 'Erdos1159.SampleReuse.variance' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\SampleVariance.lean:110:0: 'Erdos1159.SampleReuse.crowd' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2252/2288] Replayed PermanentMoments
+info: .\.\.\.\PermanentMoments.lean:105:0: 'Erdos1159.PermanentTask.mem_private' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PermanentMoments.lean:106:0: 'Erdos1159.PermanentTask.total_owned_le' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PermanentMoments.lean:107:0: 'Erdos1159.PermanentTask.mass_identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PermanentMoments.lean:108:0: 'Erdos1159.PermanentTask.square_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2253/2288] Replayed PermanentExtract
+info: .\.\.\.\PermanentExtract.lean:107:0: 'Erdos1159.PermanentTask.first_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PermanentExtract.lean:108:0: 'Erdos1159.PermanentTask.extract' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2254/2288] Replayed PermanentFull
+info: .\.\.\.\PermanentFull.lean:64:0: 'Erdos1159.PermanentTask.privateFloor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PermanentFull.lean:65:0: 'Erdos1159.PermanentTask.shallow_private' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2255/2288] Replayed PermanentLimit
+info: .\.\.\.\PermanentLimit.lean:94:0: 'Erdos1159.PermanentTask.many_private_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2256/2288] Replayed PermanentHistory
+info: .\.\.\.\PermanentHistory.lean:99:0: 'Erdos1159.PermanentTask.clean_incidence' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PermanentHistory.lean:100:0: 'Erdos1159.PermanentTask.half_clean' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PermanentHistory.lean:172:0: 'Erdos1159.PermanentTask.first_mass_history' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2257/2288] Replayed PermanentGeneral
+info: .\.\.\.\PermanentGeneral.lean:196:0: 'Erdos1159.PermanentTask.many_private_history_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2258/2288] Replayed PermanentPlane
+info: .\.\.\.\PermanentPlane.lean:98:0: 'Erdos1159.PermanentTask.physical_private_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2259/2288] Replayed SparseGainExamples
+info: .\.\.\.\SparseGainExamples.lean:200:0: 'Erdos1159.PencilKernel.rich_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\SparseGainExamples.lean:201:0: 'Erdos1159.PencilKernel.rich_arc' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\SparseGainExamples.lean:202:0: 'Erdos1159.PencilKernel.dense_instance' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\SparseGainExamples.lean:244:0: 'Erdos1159.PencilKernel.power_example' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2261/2288] Replayed ReusePack
+info: .\.\.\.\ReusePack.lean:136:0: 'Erdos1159.Reuse.pack' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2262/2288] Replayed ReuseFinish
+info: .\.\.\.\ReuseFinish.lean:93:0: 'Erdos1159.Reuse.reuse_finish' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\ReuseFinish.lean:94:0: 'Erdos1159.Reuse.reuse_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2263/2288] Replayed ReuseDensity
+info: .\.\.\.\ReuseDensity.lean:84:0: 'Erdos1159.Reuse.many_centers' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2264/2288] Replayed ReuseBulk
+info: .\.\.\.\ReuseBulk.lean:51:0: 'Erdos1159.Reuse.bulk_reuse' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2265/2288] Replayed ReuseSamples
+info: .\.\.\.\ReuseSamples.lean:92:0: 'Erdos1159.Reuse.sample_census' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2266/2288] Replayed ReuseFrequency
+info: .\.\.\.\ReuseFrequency.lean:102:0: 'Erdos1159.Reuse.double_frequency' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2267/2288] Replayed ReuseLinear
+info: .\.\.\.\ReuseLinear.lean:56:0: 'Erdos1159.Reuse.linear_sample_reuse' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2268/2288] Replayed ReusePlane
+info: .\.\.\.\ReusePlane.lean:89:0: 'Erdos1159.Reuse.plane_linear_sample_reuse' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2269/2288] Replayed SampleStep
+info: .\.\.\.\SampleStep.lean:105:0: 'Erdos1159.SampleReuse.room_for_typical' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\SampleStep.lean:106:0: 'Erdos1159.SampleReuse.potential_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2270/2288] Replayed SampleProductive
+info: .\.\.\.\SampleProductive.lean:171:0: 'Erdos1159.SampleReuse.assignments' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\SampleProductive.lean:172:0: 'Erdos1159.SampleReuse.productive' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2271/2288] Replayed SampleFull
+info: .\.\.\.\SampleFull.lean:51:0: 'Erdos1159.SampleReuse.completed' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2272/2288] Replayed SampleBudget
+info: .\.\.\.\SampleBudget.lean:115:0: 'Erdos1159.SampleReuse.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2273/2288] Replayed SampleRate
+info: .\.\.\.\SampleRate.lean:91:0: 'Erdos1159.SampleReuse.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2274/2288] Replayed SampleOwnership
+info: .\.\.\.\SampleOwnership.lean:42:0: 'Erdos1159.SampleReuse.owner_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\SampleOwnership.lean:43:0: 'Erdos1159.SampleReuse.owner_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2275/2288] Replayed SampleLimit
+info: .\.\.\.\SampleLimit.lean:67:0: 'Erdos1159.SampleReuse.registered_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2276/2288] Replayed SamplePlane
+info: .\.\.\.\SamplePlane.lean:121:0: 'Erdos1159.SampleReuse.physical_registered' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2277/2288] Replayed SampleDiagonal
+info: .\.\.\.\SampleDiagonal.lean:92:0: 'Erdos1159.SampleReuse.physical_nearly_all' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2278/2288] Replayed SampleHazard
+info: .\.\.\.\SampleHazard.lean:59:0: 'Erdos1159.SampleReuse.log_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\SampleHazard.lean:60:0: 'Erdos1159.SampleReuse.polynomial_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2279/2288] Replayed PrefixBarrier
+info: .\.\.\.\PrefixBarrier.lean:36:0: 'Erdos1159.PrefixBarrier.first_alone' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2280/2288] Replayed UniversalPrefix
+info: .\.\.\.\UniversalPrefix.lean:83:0: 'Erdos1159.Handoff.universal_prefix' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2281/2288] Replayed PrefixLimit
+info: .\.\.\.\PrefixLimit.lean:114:0: 'Erdos1159.Handoff.universal_prefix_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2288] Replayed PrefixPlane
+info: .\.\.\.\PrefixPlane.lean:138:0: 'Erdos1159.Handoff.physical_universal_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2288] Replayed SparseGainConstant
+info: .\.\.\.\SparseGainConstant.lean:74:0: 'Erdos1159.PencilKernel.constant_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\SparseGainConstant.lean:75:0: 'Erdos1159.PencilKernel.constant_fifteen' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2284/2288] Replayed SparseGainOutliers
+info: .\.\.\.\SparseGainOutliers.lean:58:0: 'Erdos1159.PencilKernel.uniform_outliers' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\SparseGainOutliers.lean:107:0: 'Erdos1159.PencilKernel.linear_outliers_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2285/2288] Replayed TaskPairResults
+info: .\.\.\.\TaskPairResults.lean:15:0: 'Erdos1159.Handoff.physical_universal_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\TaskPairResults.lean:16:0: 'Erdos1159.Colored.plane_core_threshold' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:17:0: 'Erdos1159.Handoff.exact_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\TaskPairResults.lean:18:0: 'Erdos1159.Handoff.mixed_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\TaskPairResults.lean:19:0: 'Erdos1159.HardFamily.fixed_saving' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:20:0: 'Erdos1159.CoreFrequency.approximate_frequency' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:21:0: 'Erdos1159.ArcFrame.disjoint_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:22:0: 'Erdos1159.PrefixBarrier.first_alone' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:23:0: 'Erdos1159.Handoff.universal_prefix' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:24:0: 'Erdos1159.ProtectedTurn.exchange' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:25:0: 'Erdos1159.PencilKernel.linear_outliers_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:26:0: 'Erdos1159.PencilKernel.power_example' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:27:0: 'Erdos1159.PencilKernel.uniform_outliers' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:28:0: 'Erdos1159.ArcMoments.stable_holes' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\TaskPairResults.lean:29:0: 'Erdos1159.ArcMoments.parity_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+ℹ [2286/2288] Replayed TwoPass
+info: .\.\.\.\TwoPass.lean:88:0: 'Erdos1159.SampleReuse.two_pass' depends on axioms: [Quot.sound, propext, Classical.choice]
+ℹ [2287/2288] Replayed PointReuseResults
+info: .\.\.\.\PointReuseResults.lean:42:0: 'Erdos1159.projectivePlane_logarithmic_blocking' depends on axioms: [Quot.sound, propext, Classical.choice]
+info: .\.\.\.\PointReuseResults.lean:43:0: 'Erdos1159.DirectionReuse.template_sample_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PointReuseResults.lean:44:0: 'Erdos1159.Collisions.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]
+info: .\.\.\.\PointReuseResults.lean:45:0: 'Erdos1159.SampleReuse.physical_registered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PointReuseResults.lean:46:0: 'Erdos1159.SampleReuse.physical_nearly_all' depends on axioms: [Quot.sound, propext, Classical.choice]
+info: .\.\.\.\PointReuseResults.lean:47:0: 'Erdos1159.PermanentTask.physical_private_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PointReuseResults.lean:48:0: 'Erdos1159.Reuse.plane_linear_sample_reuse' depends on axioms: [Quot.sound, propext, Classical.choice]
+info: .\.\.\.\PointReuseResults.lean:49:0: 'Erdos1159.SampleReuse.two_pass' depends on axioms: [Quot.sound, propext, Classical.choice]
+Build completed successfully.
+RedeiBarrier: 9 compiled declarations
+PatchCover: 39 compiled declarations
+NibbleCompletion: 8 compiled declarations
+NibbleGain: 6 compiled declarations
+NibbleAdaptive: 15 compiled declarations
+GeometryPair: 60 compiled declarations
+ArcMoments: 9 compiled declarations
+DirectionMoments: 4 compiled declarations
+HardFamily: 11 compiled declarations
+CollisionCount: 9 compiled declarations
+DirectionAlgebra: 4 compiled declarations
+DirectionBarrier: 4 compiled declarations
+DirectionPatch: 6 compiled declarations
+DirectionDefect: 2 compiled declarations
+DirectionSample: 2 compiled declarations
+DirectionTransfer: 1 compiled declarations
+Estimates: 11 compiled declarations
+Tilt: 6 compiled declarations
+ProductSampling: 15 compiled declarations
+WitnessMoment: 23 compiled declarations
+RepairPotential: 4 compiled declarations
+PlaneRepair: 38 compiled declarations
+LineWitness: 3 compiled declarations
+Geometry: 35 compiled declarations
+Trim: 79 compiled declarations
+Parameters: 20 compiled declarations
+IncidenceBounds: 2 compiled declarations
+Atom: 25 compiled declarations
+LocalLineBounds: 4 compiled declarations
+EmptyNumeric: 12 compiled declarations
+StandardPlane: 11 compiled declarations
+FullTheorem: 3 compiled declarations
+PermanentTask: 8 compiled declarations
+SparseGainCore: 41 compiled declarations
+Potential: 4 compiled declarations
+Repair: 2 compiled declarations
+GridRepair: 29 compiled declarations
+HistoryWindows: 3 compiled declarations
+HandoffAnchors: 2 compiled declarations
+SparseGainCover: 6 compiled declarations
+SampleVariance: 23 compiled declarations
+PermanentMoments: 11 compiled declarations
+PermanentExtract: 8 compiled declarations
+PermanentTail: 1 compiled declarations
+PermanentFull: 2 compiled declarations
+HandoffBatch: 2 compiled declarations
+HistoryHeavy: 4 compiled declarations
+HistoryRepair: 6 compiled declarations
+GeometryAdaptive: 3 compiled declarations
+HistoryGeometry: 2 compiled declarations
+HandoffPlane: 1 compiled declarations
+NibbleLimit: 32 compiled declarations
+NibbleRatio: 2 compiled declarations
+HistoryLimit: 13 compiled declarations
+HandoffLimit: 9 compiled declarations
+ColoredBudget: 4 compiled declarations
+PermanentLimit: 4 compiled declarations
+PermanentHistory: 14 compiled declarations
+PermanentGeneral: 9 compiled declarations
+SparseGainFull: 49 compiled declarations
+ColoredReserve: 2 compiled declarations
+ColoredPair: 5 compiled declarations
+KernelColor: 18 compiled declarations
+ColoredMain: 1 compiled declarations
+ColoredPlane: 4 compiled declarations
+PermanentPlane: 1 compiled declarations
+SparseGainExamples: 25 compiled declarations
+ReuseCount: 48 compiled declarations
+ReusePack: 2 compiled declarations
+ReuseFinish: 2 compiled declarations
+ReuseDensity: 2 compiled declarations
+ReuseBulk: 1 compiled declarations
+ReuseSamples: 5 compiled declarations
+ReuseFrequency: 9 compiled declarations
+ReuseLinear: 2 compiled declarations
+ReusePlane: 1 compiled declarations
+SampleStep: 109 compiled declarations
+SampleProductive: 18 compiled declarations
+SampleFull: 2 compiled declarations
+SampleBudget: 3 compiled declarations
+SampleRate: 7 compiled declarations
+SampleOwnership: 3 compiled declarations
+SampleLimit: 1 compiled declarations
+SamplePlane: 1 compiled declarations
+SampleDiagonal: 4 compiled declarations
+SampleHazard: 2 compiled declarations
+ArcStability: 5 compiled declarations
+ArcFrame: 12 compiled declarations
+ColoredThreshold: 2 compiled declarations
+CoreFrequency: 5 compiled declarations
+HandoffThreshold: 1 compiled declarations
+HandoffCapacity: 1 compiled declarations
+HandoffFinite: 7 compiled declarations
+HandoffMixed: 1 compiled declarations
+PrefixBarrier: 3 compiled declarations
+UniversalPrefix: 2 compiled declarations
+PrefixLimit: 1 compiled declarations
+PrefixPlane: 2 compiled declarations
+ProtectedTurn: 1 compiled declarations
+SparseGainConstant: 2 compiled declarations
+SparseGainOutliers: 2 compiled declarations
+HistoryVariance: 3 compiled declarations
+HistorySpectral: 1 compiled declarations
+HistoryThreshold: 8 compiled declarations
+HistorySpectralThreshold: 10 compiled declarations
+SpectralMain: 2 compiled declarations
+TaskPairResults: 0 compiled declarations
+TwoPass: 2 compiled declarations
+PointReuseResults: 0 compiled declarations
+kernel replay starting: 717 declarations, 552 theorems
+unsafe or partial code-generator declarations excluded from the target environment: #[Multiset.filter._at.Erdos1159.PatchCover.changeRows._spec_2._cstage2, Finset.filter._at.Erdos1159.PatchCover.changeRows._spec_1._cstage2, List.filterTR.loop._at.Erdos1159.PatchCover.changeRows._spec_3, Erdos1159.PatchCover.changeRows._cstage1, Multiset.filter._at.Erdos1159.PatchCover.changeRows._spec_2, Erdos1159.PatchCover.changeRows._rarg._cstage2, Finset.filter._at.Erdos1159.PatchCover.changeRows._spec_1, List.filterTR.loop._at.Erdos1159.PatchCover.changeRows._spec_3._cstage2, List.filterTR.loop._at.Erdos1159.PatchCover.changeRows._spec_3._rarg._cstage2, Erdos1159.PatchCover.changeRows._cstage2, Finset.filter._at.Erdos1159.PatchCover.changeRows._spec_1._rarg._cstage2, Multiset.filter._at.Erdos1159.PatchCover.changeRows._spec_2._rarg._cstage2, _private.WitnessMoment.0.Erdos1159.overlaps._cstage1, Finset.biUnion._at._private.WitnessMoment.0.Erdos1159.collisions._spec_1._cstage2, Finset.biUnion._at._private.WitnessMoment.0.Erdos1159.collisions._spec_1._rarg._cstage2, _private.WitnessMoment.0.Erdos1159.collisions._rarg._cstage2, _private.WitnessMoment.0.Erdos1159.overlaps._rarg._lambda_1._cstage2, _private.WitnessMoment.0.Erdos1159.collisions._cstage1, _private.WitnessMoment.0.Erdos1159.overlaps._cstage2, Finset.biUnion._at._private.WitnessMoment.0.Erdos1159.collisions._spec_1, Finset.biUnion._at._private.WitnessMoment.0.Erdos1159.overlaps._spec_1, _private.WitnessMoment.0.Erdos1159.collisions._cstage2, Finset.biUnion._at._private.WitnessMoment.0.Erdos1159.overlaps._spec_1._rarg._cstage2, _private.WitnessMoment.0.Erdos1159.overlaps._rarg._cstage2, Finset.biUnion._at._private.WitnessMoment.0.Erdos1159.overlaps._spec_1._cstage2, Finset.filter._at.Erdos1159.Plane.holes._spec_1._cstage2, Finset.filter._at.Erdos1159.Plane.holes._spec_1._rarg._cstage2, Multiset.filter._at.Erdos1159.Plane.holes._spec_2, Multiset.filter._at.Erdos1159.Plane.holes._spec_2._cstage2, Erdos1159.Plane.holes._rarg._cstage2, List.filterTR.loop._at.Erdos1159.Plane.holes._spec_3._cstage2, Erdos1159.Plane.holes._cstage1, List.filterTR.loop._at.Erdos1159.Plane.holes._spec_3._rarg._cstage2, Finset.filter._at.Erdos1159.Plane.holes._spec_1, Multiset.filter._at.Erdos1159.Plane.holes._spec_2._rarg._cstage2, List.filterTR.loop._at.Erdos1159.Plane.holes._spec_3, Erdos1159.Plane.holes._cstage2, Erdos1159.sharedPoints._rarg._cstage2, Erdos1159.privatePoints._cstage2, List.eraseTR.go._at.Erdos1159.sharedPoints._spec_3._rarg._cstage2, Finset.biUnion._at.Erdos1159.sharedPoints._spec_6._cstage2, Finset.erase._at.Erdos1159.sharedPoints._spec_1, Array.foldrMUnsafe.fold._at.Erdos1159.sharedPoints._spec_4._rarg._cstage2, List.eraseTR.go._at.Erdos1159.sharedPoints._spec_3, Finset.erase._at.Erdos1159.sharedPoints._spec_1._cstage2, Erdos1159.sharedPoints._cstage1, Array.foldrMUnsafe.fold._at.Erdos1159.sharedPoints._spec_5._rarg._cstage2, Multiset.erase._at.Erdos1159.sharedPoints._spec_2._rarg._cstage2, Finset.biUnion._at.Erdos1159.sharedPoints._spec_6, Finset.erase._at.Erdos1159.sharedPoints._spec_1._rarg._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.sharedPoints._spec_4._cstage2, Erdos1159.sharedPoints._rarg._lambda_1._cstage2, Erdos1159.privatePoints._rarg._cstage2, Multiset.erase._at.Erdos1159.sharedPoints._spec_2, Array.foldrMUnsafe.fold._at.Erdos1159.sharedPoints._spec_5, Finset.biUnion._at.Erdos1159.sharedPoints._spec_6._rarg._cstage2, Multiset.erase._at.Erdos1159.sharedPoints._spec_2._rarg._closed_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.sharedPoints._spec_4, List.eraseTR.go._at.Erdos1159.sharedPoints._spec_3._cstage2, Erdos1159.sharedPoints._cstage2, Erdos1159.privatePoints._cstage1, Array.foldrMUnsafe.fold._at.Erdos1159.sharedPoints._spec_5._cstage2, Multiset.erase._at.Erdos1159.sharedPoints._spec_2._cstage2, List.filterTR.loop._at.Erdos1159.Trim.throughExcept._spec_3, Erdos1159.Trim.throughExcept._cstage1, List.filterTR.loop._at.Erdos1159.Trim.cleaned._spec_3, Erdos1159.Trim.configurations._cstage2, Fintype.piFinset._at.Erdos1159.Trim.configurations._spec_1._rarg._closed_1._cstage2, List.filterTR.loop._at.Erdos1159.Trim.throughExcept._spec_3._rarg._cstage2, Fintype.piFinset._at.Erdos1159.Trim.configurations._spec_1._rarg._cstage2, Finset.filter._at.Erdos1159.Trim.cleaned._spec_1._rarg._cstage2, Erdos1159.Trim.options._rarg._cstage2, Erdos1159.Trim.cleaned._cstage1, Multiset.filter._at.Erdos1159.Trim.throughExcept._spec_2._cstage2, List.filterTR.loop._at.Erdos1159.Trim.cleaned._spec_3._rarg._lambda_2._cstage2, Erdos1159.Trim.options._cstage1, Finset.filter._at.Erdos1159.Trim.cleaned._spec_1, Fintype.piFinset._at.Erdos1159.Trim.configurations._spec_1, Erdos1159.Trim.throughExcept._rarg._cstage2, Finset.filter._at.Erdos1159.Trim.cleaned._spec_1._cstage2, Fintype.piFinset._at.Erdos1159.Trim.configurations._spec_1._cstage2, Fintype.piFinset._at.Erdos1159.Trim.configurations._spec_1._rarg._lambda_1._cstage2, List.filterTR.loop._at.Erdos1159.Trim.cleaned._spec_3._rarg._lambda_1._cstage2, List.filterTR.loop._at.Erdos1159.Trim.cleaned._spec_3._cstage2, Erdos1159.Trim.configurations._cstage1, Erdos1159.Trim.throughExcept._cstage2, Erdos1159.Trim.configurations._rarg._lambda_1._cstage2, Erdos1159.Trim.cleaned._rarg._cstage2, Erdos1159.Trim.options._cstage2, Erdos1159.Trim.configurations._rarg._cstage2, Multiset.filter._at.Erdos1159.Trim.cleaned._spec_2, Multiset.filter._at.Erdos1159.Trim.throughExcept._spec_2._rarg._cstage2, List.filterTR.loop._at.Erdos1159.Trim.throughExcept._spec_3._cstage2, Multiset.filter._at.Erdos1159.Trim.cleaned._spec_2._rarg._cstage2, Finset.filter._at.Erdos1159.Trim.throughExcept._spec_1, Finset.filter._at.Erdos1159.Trim.throughExcept._spec_1._cstage2, Erdos1159.Trim.cleaned._cstage2, Multiset.filter._at.Erdos1159.Trim.throughExcept._spec_2, Finset.filter._at.Erdos1159.Trim.throughExcept._spec_1._rarg._cstage2, List.filterTR.loop._at.Erdos1159.Trim.cleaned._spec_3._rarg._cstage2, Multiset.filter._at.Erdos1159.Trim.cleaned._spec_2._cstage2, Erdos1159.PencilKernel.through._cstage1, Multiset.filter._at.Erdos1159.PencilKernel.through._spec_2._rarg._cstage2, Erdos1159.PencilKernel.residual._cstage2, Finset.filter._at.Erdos1159.PencilKernel.residual._spec_1._rarg._cstage2, Erdos1159.PencilKernel.centers._cstage1, Finset.filter._at.Erdos1159.PencilKernel.centers._spec_1, Multiset.filter._at.Erdos1159.PencilKernel.centers._spec_2._rarg._cstage2, Finset.filter._at.Erdos1159.PencilKernel.residual._spec_1, List.filterTR.loop._at.Erdos1159.PencilKernel.residual._spec_3._rarg._cstage2, Multiset.filter._at.Erdos1159.PencilKernel.residual._spec_2._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.centers._spec_3._rarg._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.residual._spec_3, Multiset.filter._at.Erdos1159.PencilKernel.through._spec_2, List.filterTR.loop._at.Erdos1159.PencilKernel.through._spec_3._rarg._cstage2, Finset.filter._at.Erdos1159.PencilKernel.centers._spec_1._cstage2, Erdos1159.PencilKernel.centers._cstage2, Multiset.filter._at.Erdos1159.PencilKernel.residual._spec_2, Finset.filter._at.Erdos1159.PencilKernel.through._spec_1, Erdos1159.PencilKernel.centers._rarg._cstage2, Finset.filter._at.Erdos1159.PencilKernel.centers._spec_1._rarg._cstage2, Multiset.filter._at.Erdos1159.PencilKernel.centers._spec_2, List.filterTR.loop._at.Erdos1159.PencilKernel.centers._spec_3._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.through._spec_3, Multiset.filter._at.Erdos1159.PencilKernel.centers._spec_2._cstage2, Finset.filter._at.Erdos1159.PencilKernel.through._spec_1._cstage2, Erdos1159.PencilKernel.through._cstage2, Multiset.filter._at.Erdos1159.PencilKernel.residual._spec_2._rarg._cstage2, Erdos1159.PencilKernel.residual._cstage1, Multiset.filter._at.Erdos1159.PencilKernel.through._spec_2._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.residual._spec_3._cstage2, Finset.filter._at.Erdos1159.PencilKernel.residual._spec_1._cstage2, Erdos1159.PencilKernel.residual._rarg._cstage2, Finset.filter._at.Erdos1159.PencilKernel.through._spec_1._rarg._cstage2, Erdos1159.PencilKernel.through._rarg._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.through._spec_3._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.centers._spec_3, List.foldrTR._at.Erdos1159.GridRepair.graph._spec_6._cstage2, Finset.image._at.Erdos1159.GridRepair.graph._spec_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.GridRepair.graph._spec_7, Array.foldrMUnsafe.fold._at.Erdos1159.GridRepair.graph._spec_8, Finset.image._at.Erdos1159.GridRepair.graph._spec_1, List.pwFilter._at.Erdos1159.GridRepair.graph._spec_5, Erdos1159.GridRepair.graph._cstage2, Multiset.toFinset._at.Erdos1159.GridRepair.graph._spec_2, Multiset.dedup._at.Erdos1159.GridRepair.graph._spec_3, Array.foldrMUnsafe.fold._at.Erdos1159.GridRepair.graph._spec_8._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.GridRepair.graph._spec_7._cstage2, List.dedup._at.Erdos1159.GridRepair.graph._spec_4, Array.foldrMUnsafe.fold._at.Erdos1159.GridRepair.graph._spec_7._lambda_1._closed_1._cstage2, List.foldrTR._at.Erdos1159.GridRepair.graph._spec_6, Array.foldrMUnsafe.fold._at.Erdos1159.GridRepair.graph._spec_7._lambda_1._cstage2, List.dedup._at.Erdos1159.GridRepair.graph._spec_4._cstage2, List.pwFilter._at.Erdos1159.GridRepair.graph._spec_5._cstage2, Multiset.toFinset._at.Erdos1159.GridRepair.graph._spec_2._cstage2, Erdos1159.GridRepair.graph._cstage1, Multiset.dedup._at.Erdos1159.GridRepair.graph._spec_3._cstage2, Erdos1159.GridRepair.graph._lambda_1._cstage2, Erdos1159.PencilKernel.BoardLines._cstage1, Erdos1159.PencilKernel.BoardLines._cstage2, Multiset.filter._at.Erdos1159.SampleReuse.deg._spec_3._cstage2, Finset.filter._at.Erdos1159.SampleReuse.deg._spec_2, Erdos1159.PencilKernel.through._at.Erdos1159.SampleReuse.deg._spec_1, Erdos1159.PencilKernel.through._at.Erdos1159.SampleReuse.deg._spec_1._closed_1._cstage2, List.filterTR.loop._at.Erdos1159.SampleReuse.deg._spec_4, Finset.filter._at.Erdos1159.SampleReuse.deg._spec_2._cstage2, List.filterTR.loop._at.Erdos1159.SampleReuse.deg._spec_4._cstage2, Erdos1159.SampleReuse.deg._cstage1, Erdos1159.PencilKernel.through._at.Erdos1159.SampleReuse.deg._spec_1._closed_2._cstage2, Erdos1159.PencilKernel.through._at.Erdos1159.SampleReuse.deg._spec_1._cstage2, Multiset.filter._at.Erdos1159.SampleReuse.deg._spec_3, Erdos1159.SampleReuse.deg._cstage2, Erdos1159.HistoryRepair.allowance._cstage1, Erdos1159.HistoryRepair.allowance._cstage2, Erdos1159.NibbleLimit.choicesC._cstage1, Erdos1159.NibbleLimit.cap._cstage1, Erdos1159.NibbleLimit.choicesB._cstage2, Nat.findX._at.Erdos1159.NibbleLimit.width._spec_2, Nat.find._at.Erdos1159.NibbleLimit.width._spec_1._cstage2, Erdos1159.NibbleLimit.width._cstage2, Erdos1159.NibbleLimit.cap._cstage2, Erdos1159.NibbleLimit.choicesC._cstage2, _private.Batteries.WF.0.WellFounded.fixC._at.Erdos1159.NibbleLimit.width._spec_3, _private.Batteries.WF.0.WellFounded.fixC._at.Erdos1159.NibbleLimit.width._spec_3._cstage2, Nat.find._at.Erdos1159.NibbleLimit.width._spec_1, Erdos1159.NibbleLimit.choicesB._cstage1, Nat.findX._at.Erdos1159.NibbleLimit.width._spec_2._cstage2, Erdos1159.NibbleLimit.width._cstage1, Erdos1159.Handoff.witnessCap._cstage1, Erdos1159.Handoff.base._cstage1, Erdos1159.Handoff.witnessCap._cstage2, Erdos1159.Handoff.base._cstage2, Erdos1159.Colored.donors._cstage2, Erdos1159.Colored.donors._cstage1, List.eraseTR.go._at.Erdos1159.PencilKernel.free._spec_12, List.dedup._at.Erdos1159.PencilKernel.free._spec_4._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_14._cstage2, List.pwFilter._at.Erdos1159.PencilKernel.free._spec_5, Multiset.toFinset._at.Erdos1159.PencilKernel.free._spec_2._cstage2, Erdos1159.PencilKernel.free._cstage2, List.pwFilter._at.Erdos1159.PencilKernel.free._spec_5._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_7, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_19, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_7._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_8, List.eraseTR.go._at.Erdos1159.PencilKernel.free._spec_17, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_14, List.elem._at.Erdos1159.PencilKernel.free._spec_11, List.elem._at.Erdos1159.PencilKernel.free._spec_11._cstage2, List.diff._at.Erdos1159.PencilKernel.free._spec_10, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_7._lambda_1._cstage2, Multiset.sub._at.Erdos1159.PencilKernel.free._spec_9, List.diff._at.Erdos1159.PencilKernel.free._spec_10._cstage2, Multiset.toFinset._at.Erdos1159.PencilKernel.free._spec_2, Erdos1159.PencilKernel.free._lambda_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_19._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_18._cstage2, Finset.image._at.Erdos1159.PencilKernel.free._spec_1, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_13, Multiset.dedup._at.Erdos1159.PencilKernel.free._spec_3._cstage2, List.foldrTR._at.Erdos1159.PencilKernel.free._spec_6, Finset.image._at.Erdos1159.PencilKernel.free._spec_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_13._cstage2, List.dedup._at.Erdos1159.PencilKernel.free._spec_4, List.foldrTR._at.Erdos1159.PencilKernel.free._spec_6._cstage2, Erdos1159.PencilKernel.free._cstage1, Erdos1159.PencilKernel.free._closed_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_18, Multiset.sub._at.Erdos1159.PencilKernel.free._spec_9._cstage2, List.eraseTR.go._at.Erdos1159.PencilKernel.free._spec_12._cstage2, List.elem._at.Erdos1159.PencilKernel.free._spec_16, Array.foldrMUnsafe.fold._at.Erdos1159.PencilKernel.free._spec_8._cstage2, List.eraseTR.go._at.Erdos1159.PencilKernel.free._spec_17._cstage2, List.elem._at.Erdos1159.PencilKernel.free._spec_16._cstage2, List.diff._at.Erdos1159.PencilKernel.free._spec_15, List.diff._at.Erdos1159.PencilKernel.free._spec_10._closed_1._cstage2, List.diff._at.Erdos1159.PencilKernel.free._spec_15._cstage2, Multiset.dedup._at.Erdos1159.PencilKernel.free._spec_3, _private.KernelColor.0.Erdos1159.KernelColor.split.match_1.splitter._cstage2, Erdos1159.KernelColor.split.match_1._cstage1, _private.KernelColor.0.Erdos1159.KernelColor.split.match_1.splitter._cstage1, _private.KernelColor.0.Erdos1159.KernelColor.split.match_1.splitter._rarg._cstage2, Erdos1159.PencilKernel.through._at.Erdos1159.PencilKernel.rich._spec_1, Multiset.filter._at.Erdos1159.PencilKernel.rich._spec_6, Erdos1159.PencilKernel.through._at.Erdos1159.PencilKernel.rich._spec_1._cstage2, Erdos1159.PencilKernel.rich._cstage1, Multiset.filter._at.Erdos1159.PencilKernel.rich._spec_6._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.rich._spec_4._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.rich._spec_7._cstage2, Multiset.filter._at.Erdos1159.PencilKernel.rich._spec_3._cstage2, Finset.filter._at.Erdos1159.PencilKernel.rich._spec_5, Finset.filter._at.Erdos1159.PencilKernel.rich._spec_5._cstage2, Erdos1159.PencilKernel.through._at.Erdos1159.PencilKernel.rich._spec_1._closed_1._cstage2, Finset.filter._at.Erdos1159.PencilKernel.rich._spec_2, Multiset.filter._at.Erdos1159.PencilKernel.rich._spec_3, Erdos1159.PencilKernel.rich._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.rich._spec_4, Erdos1159.PencilKernel.through._at.Erdos1159.PencilKernel.rich._spec_1._closed_2._cstage2, List.filterTR.loop._at.Erdos1159.PencilKernel.rich._spec_7, Finset.filter._at.Erdos1159.PencilKernel.rich._spec_2._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.Reuse.cross._spec_11, Multiset.ndunion._at.Erdos1159.Reuse.cross._spec_1._cstage2, Erdos1159.Reuse.loads._cstage1, List.foldrTR._at.Erdos1159.Reuse.cross._spec_9, Array.foldrMUnsafe.fold._at.Erdos1159.Reuse.cross._spec_10, Array.foldrMUnsafe.fold._at.Erdos1159.Reuse.cross._spec_10._cstage2, List.foldrTR._at.Erdos1159.Reuse.cross._spec_9._cstage2, List.filterTR.loop._at.Erdos1159.Reuse.loads._spec_3, List.elem._at.Erdos1159.Reuse.cross._spec_3, List.insert._at.Erdos1159.Reuse.cross._spec_7, List.elem._at.Erdos1159.Reuse.cross._spec_8._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.Reuse.cross._spec_6, Erdos1159.Reuse.cross._cstage1, Array.foldrMUnsafe.fold._at.Erdos1159.Reuse.cross._spec_6._cstage2, Finset.sum._at.Erdos1159.Reuse.potential._spec_1, Erdos1159.Reuse.potential._cstage1, Multiset.filter._at.Erdos1159.Reuse.loads._spec_2, List.filterTR.loop._at.Erdos1159.Reuse.loads._spec_3._cstage2, List.elem._at.Erdos1159.Reuse.cross._spec_3._cstage2, List.insert._at.Erdos1159.Reuse.cross._spec_7._cstage2, Finset.filter._at.Erdos1159.Reuse.loads._spec_1, List.insert._at.Erdos1159.Reuse.cross._spec_2, List.foldrTR._at.Erdos1159.Reuse.cross._spec_4, Array.foldrMUnsafe.fold._at.Erdos1159.Reuse.cross._spec_5, List.insert._at.Erdos1159.Reuse.cross._spec_2._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.Reuse.cross._spec_5._cstage2, List.foldrTR._at.Erdos1159.Reuse.cross._spec_4._cstage2, Finset.filter._at.Erdos1159.Reuse.loads._spec_1._cstage2, Multiset.sum._at.Erdos1159.Reuse.potential._spec_2._closed_1._cstage2, Erdos1159.Reuse.loads._cstage2, Multiset.sum._at.Erdos1159.Reuse.potential._spec_2, Multiset.ndunion._at.Erdos1159.Reuse.cross._spec_1, Multiset.sum._at.Erdos1159.Reuse.potential._spec_2._cstage2, List.elem._at.Erdos1159.Reuse.cross._spec_3._closed_1._cstage2, Finset.sum._at.Erdos1159.Reuse.potential._spec_1._cstage2, Erdos1159.Reuse.cross._cstage2, Multiset.filter._at.Erdos1159.Reuse.loads._spec_2._cstage2, Finset.sum._at.Erdos1159.Reuse.potential._spec_1._rarg._cstage2, Erdos1159.Reuse.potential._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.Reuse.cross._spec_11._cstage2, List.elem._at.Erdos1159.Reuse.cross._spec_8, Erdos1159.Reuse.potential._lambda_1._cstage2, Multiset.sub._at.Erdos1159.SampleReuse.board._spec_28, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_32._cstage2, Multiset.dedup._at.Erdos1159.SampleReuse.board._spec_3, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_27._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_7, List.dedup._at.Erdos1159.SampleReuse.board._spec_23, List.foldrTR._at.Erdos1159.SampleReuse.board._spec_6, List.diff._at.Erdos1159.SampleReuse.board._spec_10._closed_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_7._cstage2, List.dedup._at.Erdos1159.SampleReuse.board._spec_23._cstage2, Erdos1159.SampleReuse.load._cstage2, List.foldrTR._at.Erdos1159.SampleReuse.board._spec_6._cstage2, Multiset.sub._at.Erdos1159.SampleReuse.board._spec_9, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_26, List.elem._at.Erdos1159.SampleReuse.board._spec_11, Finset.image._at.Erdos1159.SampleReuse.board._spec_20, Multiset.dedup._at.Erdos1159.SampleReuse.board._spec_3._cstage2, List.elem._at.Erdos1159.SampleReuse.board._spec_11._cstage2, Finset.image._at.Erdos1159.SampleReuse.board._spec_20._cstage2, List.diff._at.Erdos1159.SampleReuse.board._spec_34._cstage2, List.dedup._at.Erdos1159.SampleReuse.board._spec_4._cstage2, List.eraseTR.go._at.Erdos1159.SampleReuse.board._spec_12, List.elem._at.Erdos1159.SampleReuse.board._spec_35._cstage2, Erdos1159.SampleReuse.potential._lambda_1._cstage2, Finset.image._at.Erdos1159.SampleReuse.board._spec_1, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_14._cstage2, List.eraseTR.go._at.Erdos1159.SampleReuse.board._spec_31._cstage2, Erdos1159.SampleReuse.board._cstage1, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_27, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_8, List.eraseTR.go._at.Erdos1159.SampleReuse.board._spec_17, Multiset.toFinset._at.Erdos1159.SampleReuse.board._spec_2, List.foldrTR._at.Erdos1159.SampleReuse.board._spec_25._cstage2, Multiset.filter._at.Erdos1159.SampleReuse.load._spec_2, List.diff._at.Erdos1159.SampleReuse.board._spec_10, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_33, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_33._cstage2, Erdos1159.SampleReuse.potential._cstage1, List.diff._at.Erdos1159.SampleReuse.board._spec_10._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_19, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_8._cstage2, Multiset.filter._at.Erdos1159.SampleReuse.load._spec_2._cstage2, List.pwFilter._at.Erdos1159.SampleReuse.board._spec_5, Multiset.toFinset._at.Erdos1159.SampleReuse.board._spec_2._cstage2, Finset.sum._at.Erdos1159.SampleReuse.potential._spec_1, List.eraseTR.go._at.Erdos1159.SampleReuse.board._spec_17._cstage2, Finset.sum._at.Erdos1159.SampleReuse.potential._spec_1._cstage2, Finset.sum._at.Erdos1159.SampleReuse.potential._spec_1._rarg._closed_1._cstage2, List.pwFilter._at.Erdos1159.SampleReuse.board._spec_5._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_18, Multiset.sub._at.Erdos1159.SampleReuse.board._spec_9._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_26._cstage2, Erdos1159.SampleReuse.load._cstage1, List.eraseTR.go._at.Erdos1159.SampleReuse.board._spec_12._cstage2, Finset.sum._at.Erdos1159.SampleReuse.potential._spec_1._rarg._cstage2, List.foldrTR._at.Erdos1159.SampleReuse.board._spec_25, List.diff._at.Erdos1159.SampleReuse.board._spec_29._cstage2, Erdos1159.SampleReuse.board._lambda_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_7._lambda_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_13._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_38._cstage2, Multiset.toFinset._at.Erdos1159.SampleReuse.board._spec_21, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_37, List.filterTR.loop._at.Erdos1159.SampleReuse.load._spec_3._closed_1._cstage2, List.elem._at.Erdos1159.SampleReuse.board._spec_16, List.filterTR.loop._at.Erdos1159.SampleReuse.load._spec_3, List.elem._at.Erdos1159.SampleReuse.board._spec_16._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_37._cstage2, List.filterTR.loop._at.Erdos1159.SampleReuse.load._spec_3._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_32, Erdos1159.SampleReuse.board._closed_2._cstage2, Erdos1159.SampleReuse.board._lambda_2._cstage2, Finset.filter._at.Erdos1159.SampleReuse.load._spec_1, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_19._cstage2, Erdos1159.SampleReuse.potential._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_18._cstage2, List.diff._at.Erdos1159.SampleReuse.board._spec_29, Multiset.dedup._at.Erdos1159.SampleReuse.board._spec_22, Erdos1159.SampleReuse.board._closed_1._cstage2, Multiset.sub._at.Erdos1159.SampleReuse.board._spec_28._cstage2, List.diff._at.Erdos1159.SampleReuse.board._spec_15, Finset.image._at.Erdos1159.SampleReuse.board._spec_1._cstage2, List.dedup._at.Erdos1159.SampleReuse.board._spec_4, List.diff._at.Erdos1159.SampleReuse.board._spec_34, List.diff._at.Erdos1159.SampleReuse.board._spec_15._cstage2, List.elem._at.Erdos1159.SampleReuse.board._spec_35, List.filterTR.loop._at.Erdos1159.SampleReuse.load._spec_3._closed_2._cstage2, List.elem._at.Erdos1159.SampleReuse.board._spec_30, Multiset.dedup._at.Erdos1159.SampleReuse.board._spec_22._cstage2, Erdos1159.SampleReuse.board._cstage2, List.eraseTR.go._at.Erdos1159.SampleReuse.board._spec_36, List.pwFilter._at.Erdos1159.SampleReuse.board._spec_24, List.pwFilter._at.Erdos1159.SampleReuse.board._spec_24._cstage2, List.elem._at.Erdos1159.SampleReuse.board._spec_30._cstage2, List.eraseTR.go._at.Erdos1159.SampleReuse.board._spec_36._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_14, List.eraseTR.go._at.Erdos1159.SampleReuse.board._spec_31, Multiset.toFinset._at.Erdos1159.SampleReuse.board._spec_21._cstage2, Finset.filter._at.Erdos1159.SampleReuse.load._spec_1._cstage2, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_13, Array.foldrMUnsafe.fold._at.Erdos1159.SampleReuse.board._spec_38, _private.ArcFrame.0.Erdos1159.ArcFrame.tips._cstage2, _private.ArcFrame.0.Erdos1159.ArcFrame.tips._cstage1, _private.ArcFrame.0.Erdos1159.ArcFrame.tips._rarg._cstage2, Erdos1159.HistorySpectralThreshold.allowance._cstage2, Erdos1159.HistorySpectralThreshold.allowance._cstage1]
+kernel replay passed: 717 declarations, 552 theorems; project axioms 0
+GF(8): 28 exterior lines; checked 525 exhaustive fresh affine-additive permutations
+  k=2, directions=7, holes=12, exterior pairs=16, holes after two new cells=9
+  k=4, directions=5, holes=9, exterior pairs=16, holes after two new cells=8
+GF(16): 120 exterior lines; checked 1989 fresh candidates through both examples
+  k=2, directions=15, holes=56, exterior pairs=64, holes after two new cells=49
+  k=4, directions=9, holes=40, exterior pairs=72, holes after two new cells=39
+  k=8, directions=9, holes=38, exterior pairs=88, holes after two new cells=36
+PG(2,8), seed y=x^2, 28 empty transverse lines.
+Fresh cap-two permutations: 203
+Unordered feasible pairs: 6279
+Every pair leaves 12 transverse lines empty on the whole board.
+Remaining SEED holes -> number of pairs: [(3, 1932), (4, 1995), (5, 1344), (6, 840), (7, 168)]
+Verified 111 Lean source files, the full project kernel replay, and two finite checks.

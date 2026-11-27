@@ -1,0 +1,7 @@
+GF(8): 28 exterior lines; checked 525 exhaustive fresh affine-additive permutations
+  k=2, directions=7, holes=12, exterior pairs=16, holes after two new cells=9
+  k=4, directions=5, holes=9, exterior pairs=16, holes after two new cells=8
+GF(16): 120 exterior lines; checked 1989 fresh candidates through both examples
+  k=2, directions=15, holes=56, exterior pairs=64, holes after two new cells=49
+  k=4, directions=9, holes=40, exterior pairs=72, holes after two new cells=39
+  k=8, directions=9, holes=38, exterior pairs=88, holes after two new cells=36

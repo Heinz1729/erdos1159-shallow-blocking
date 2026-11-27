@@ -1,0 +1,49 @@
+import CollisionCount
+import DirectionAlgebra
+import DirectionBarrier
+import DirectionDefect
+import DirectionMoments
+import DirectionPatch
+import DirectionSample
+import DirectionTransfer
+import FullTheorem
+import PermanentExtract
+import PermanentFull
+import PermanentGeneral
+import PermanentHistory
+import PermanentLimit
+import PermanentMoments
+import PermanentPlane
+import PermanentTail
+import PermanentTask
+import ReuseBulk
+import ReuseCount
+import ReuseDensity
+import ReuseFinish
+import ReuseFrequency
+import ReuseLinear
+import ReusePack
+import ReusePlane
+import ReuseSamples
+import SampleBudget
+import SampleDiagonal
+import SampleFull
+import SampleHazard
+import SampleLimit
+import SampleOwnership
+import SamplePlane
+import SampleProductive
+import SampleRate
+import SampleStep
+import SampleVariance
+import TaskPairResults
+import TwoPass
+
+#print axioms Erdos1159.projectivePlane_logarithmic_blocking
+#print axioms Erdos1159.DirectionReuse.template_sample_bound
+#print axioms Erdos1159.Collisions.transfer
+#print axioms Erdos1159.SampleReuse.physical_registered
+#print axioms Erdos1159.SampleReuse.physical_nearly_all
+#print axioms Erdos1159.PermanentTask.physical_private_centers
+#print axioms Erdos1159.Reuse.plane_linear_sample_reuse
+#print axioms Erdos1159.SampleReuse.two_pass

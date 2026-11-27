@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一个点能接手多少条漏线？有限射影平面的第二层修补</title>
+<style>
+@page{size:A4;margin:16mm 19mm 18mm;@bottom-left{content:"Erdős 1159　·　第二层的共点修补";color:#586664;font:8pt "Microsoft YaHei"}@bottom-right{content:counter(page);font:9pt Georgia;color:#586664}}
+*{box-sizing:border-box}html{background:#e9eeeb}body{max-width:850px;margin:2em auto;padding:2.7em 3.2em;color:#192d2d;background:white;font:16px/1.72 "Microsoft YaHei","Noto Sans SC",sans-serif}h1,h2,h3{color:#184c49;line-height:1.38;break-after:avoid}h1{font-size:2.02em;margin:.32em 0 .48em}h2{font-size:1.48em;margin:1.5em 0 .65em}h3{font-size:1.03em;margin:.85em 0 .25em}p{margin:.54em 0;orphans:2;widows:2}.meta,small{color:#536663;font-size:.88em}.math,.eq{font-family:Cambria,"Microsoft YaHei",serif}.eq{padding:.42em .83em;background:#eff5f2;margin:.66em 0;border-left:2px solid #548d82;break-inside:avoid}table{width:100%;border-collapse:collapse;margin:.7em 0;break-inside:avoid}th,td{text-align:left;vertical-align:top;padding:.38em .5em;border-bottom:1px solid #cbd7d2}th{background:#edf4f0;color:#214f49}sup,sub{font-size:.72em;line-height:0}code{font: .83em Consolas,monospace;overflow-wrap:anywhere}a{color:#11665c}header{border-bottom:1.7px solid #52877b}header .meta{margin:0}.key{font-size:1.08em}section{margin:2em 0}@media(max-width:700px){body{padding:1.25em;margin:0}}@media print{html{background:white}body{padding:0;margin:0;max-width:none;font-size:11.4pt;line-height:1.65}section{margin:0;break-before:page}section:first-of-type{break-before:auto}h1{font-size:20pt}h2{font-size:15.5pt;margin:0 0 .6em}header{margin-bottom:.75em}.eq,th{print-color-adjust:exact;-webkit-print-color-adjust:exact}a{color:#214f49}}
+@media print{body{font-size:12.55pt;line-height:1.72}}
+</style></head><body>
+<header><p class="meta">有限几何与概率组合　·　中文研究手稿　·　2026 年 11 月 27 日</p>
+<h1>一个点能接手多少条漏线？<br>有限射影平面的第二层修补</h1></header>
+<section><p class="key">可以让同一个新点接手许多条分散的首层漏线，且各点获得的任务彼此不同。抽样定理所需的幂次节省仍然开放。本文给出正向构造、一个可检验的充分条件，以及对一类第二层选择规则的定量反例。</p>
+<h3>问题与单位</h3><p>在 <i>q</i> 阶射影平面选一条无穷远线和其上两个方向。余下 <i>q</i>² 个仿射点构成行列棋盘。一张满配对是每行每列各一点的集合。设一张浅的首层已固定，禁止再次选它的点和以前使用过的点。称一层“浅”，指每条射影直线上的点数有一个统一的 <i>o</i>(ln <i>q</i>) 上界。每轮等量换层保住旧线的前提是撤掉的层已把旧线全部交接；本文分析随后换入的两张配对。记 <i>m</i> 为交给第二层的任务线数。</p>
+<table><thead><tr><th>任务范围</th><th>获得的保证</th></tr></thead><tbody>
+<tr><td>任意超线性任务集，<i>m/q</i>→∞</td><td>每行、每列禁点均为 <i>o</i>(<i>q</i>)。新浅满配对内有 <i>q</i>−<i>o</i>(<i>q</i>) 个不同点，各登记至少 (e<sup>−1</sup>−<i>o</i>(1))<i>m/q</i> 条不同的线，合计至少覆盖 (1−e<sup>−1</sup>−<i>o</i>(1))<i>m</i> 条。</td></tr>
+<tr><td>要求每条已分配的线在整张第二层只有一个见证</td><td>每行、每列禁点至多 <i>q</i>/8。可以另选一张浅满配对，其中 Ω(<i>q</i>) 个点各独占 Ω(<i>m/q</i>) 条任务。允许任务线经过历史禁点。</td></tr>
+<tr><td>固定母集的线性大小随机样本</td><td>母集至少 12<i>q</i> 条干净漏线，每行、每列禁点至多 <i>q</i>/8。在 ⌊<i>q</i>/2⌋+⌊<i>q</i>/100000⌋ 元样本中，至少 1/5000 可以用一张历史全新的浅满配对全覆盖。</td></tr>
+<tr><td>首层扩充为超卵形，第二层接近加性模板</td><td>模板峰值 <i>k</i>=<i>o</i>(<i>q</i>)，至多换入 (1/4−ξ)<i>q</i> 个新点时，仍留下 Ω<sub>ξ</sub>(<i>q</i>²/<i>k</i>) 条首层外线。</td></tr>
+</tbody></table>
+<p>以下概率均相对于明示的有限均匀分布。线性大小的零漏样本和超线性大小的常比例覆盖不能合并成同一个样本结论。Erdős 原问题询问阻塞集的绝对常数峰值。[<a href="https://www.erdosproblems.com/1159">原题</a>]</p></section>
+<section><h2>1　逐步选择能接手多条线的点</h2>
+<p>任一非轴线是一张从行到列的排列，两条不同线至多共有一格。设 <i>R</i> 是当前仍未登记的真实任务，<i>r</i>=|<i>R</i>|，记 <i>d</i>(<i>z</i>) 为经过格点 <i>z</i> 的 <i>R</i> 中的线数。数关联、再数相交的有序不同线对，得 ∑<i>d</i>=<i>qr</i>、∑<i>d</i>(<i>d</i>−1)≤<i>r</i>(<i>r</i>−1)。由此</p>
+<p class="eq">∑<sub>z</sub> (<i>q d</i>(<i>z</i>)−<i>r</i>)² ≤ <i>q</i>³<i>r</i>。　故 |<i>q d</i>−<i>r</i>|&gt;η<i>r</i> 的格点至多 <i>q</i>³/(η²<i>r</i>) 个。</p>
+<p>取 <i>s</i>=⌊λ<i>q</i>⌋。至多 <i>s</i> 步内，尚未使用的行、列交出至少 (<i>q</i>−<i>s</i>)² 个格点。取 η=(<i>h/q</i>)<sup>−1/4</sup>，其中 <i>h</i>≤<i>m</i> 且 <i>h/q</i>→∞。只要 <i>r</i> 是 <i>m</i> 的正常数比例，异常格点只占 <i>o</i>(<i>q</i>²)。每行、每列禁点至多 <i>g</i>=<i>o</i>(<i>q</i>) 时，删去全部禁格至多再花 <i>qg</i> 格。于是每轮有 Ω<sub>λ</sub>(<i>q</i>²) 个历史全新且度数落在 [(1−η)<i>r/q</i>, (1+η)<i>r/q</i>] 的候选点。对整条线都避开历史的任务，正度数已经自动保证全新。</p>
+<p>在候选中控制额外峰值。给每条监测线 ℓ 权重 <i>w</i><sup>|<i>S</i>∩ℓ|</sup>，其中 <i>S</i> 是已选格点。若候选至少 <i>bq</i> 个，在线与候选之间交换求和，存在一格使总权重乘数不超过 1+(<i>w</i>−1)/<i>b</i>。这里 <i>b</i> 是 <i>q</i> 的固定比例。监测线不超过 <i>q</i>² 条，取缓慢增大的 <i>w</i>，如与 ln <i>q</i> 同阶的整数。至多 <i>q</i> 步后，总权重的对数为 <i>O</i><sub>λ</sub>(ln <i>q</i>)，故每线峰值为 <i>O</i><sub>λ</sub>(ln <i>q</i>/ln ln <i>q</i>)。</p>
+<p>每次立即删除经过新点的全部现存任务，作为该点的见证组。每条线最多登记一次。若 <i>r</i><sub>i</sub> 是第 <i>i</i> 步前的真余量，则</p>
+<p class="eq">(1−(1+η)/<i>q</i>)<sup>i</sup><i>m</i> ≤ <i>r</i><sub>i</sub> ≤ (1−(1−η)/<i>q</i>)<sup>i</sup><i>m</i>。</p>
+<p>下界维持了证明所需的正常数比例，亦保证每点登记 Ω<sub>λ</sub>(<i>m/q</i>) 条线。上界在第 <i>s</i> 步给出 (e<sup>−λ</sup>+<i>o</i>(1))<i>m</i>。冻结已登记点，将剩余部分补成合法满配对。Hall 条件来自剩余行列数远大于 2<i>g</i>。指定 <i>k</i> 格同时出现在均匀合法补全中的概率至多 <i>c</i><sup>−k</sup>，其中 <i>c</i> 与 <i>q</i> 同阶；对线及其 <i>k</i> 元子集求和使补全峰值仍为 <i>o</i>(ln <i>q</i>)。两层合计每轴至多两点，峰值至多两层峰值之和。</p></section>
+<section><h2>2　大样本的常比例与小样本的全覆盖</h2>
+<p>第 1 节的上下界对固定 λ 趋于同一个 e<sup>−λ</sup>。故每个已登记点的清单至少有 (e<sup>−λ</sup>−<i>o</i>(1))<i>m/q</i> 条。对任意要求的误差 α&gt;0，先固定足够近于 1 的 λ，再取足够大的 <i>q</i>，使点数比例、每点清单、余量和峰值除以 ln <i>q</i> 同时达标。对 α=1/(<i>j</i>+2) 的起效阶数作对角选取，即得首页第一项。误差仅依赖禁度和任务规模下界，对平面、任务以及禁板一致。<code>SampleReuse.physical_nearly_all</code> 核验了这组量词。</p>
+<h3>一种不需要渐近调参的登记法</h3>
+<p>在 <i>m</i>≥4<i>q</i>、8<i>g</i>≤<i>q</i> 且任务线干净时，设 <i>d</i>=⌊<i>m</i>/(4<i>q</i>)⌋、<i>s</i>=⌊<i>q</i>/64⌋。由 ∑<i>d</i>(<i>z</i>)²≤<i>mq</i>+<i>m</i>² 和柯西不等式，至少 <i>q</i>²/8 格承载 2<i>d</i> 条任务。已用行列删除至多 2<i>sq</i> 格，经过 ≥<i>d</i>+1 条已登记线的点至多 <i>sdq</i>/(<i>d</i>+1)。每轮还能从正常数比例的棋盘选一点，登记 <i>d</i> 条未登记的线。用第 1 节的势函数与补全，得一张浅满配对，其中 <i>s</i> 个见证点负责 <i>sd</i> 条不同任务线。<i>m/q</i>→∞ 时这给出显式比例 1/256+<i>o</i>(1)。</p>
+<h3>第二层能完整承担的随机样本</h3>
+<p>设每行、每列禁点至多 <i>q</i>/8，母集 <i>H</i> 有 <i>h</i>≥12<i>q</i> 条全线避开历史的任务，令 <i>m</i>=⌊<i>q</i>/2⌋+⌊<i>q</i>/100000⌋，<i>d</i>=⌊<i>h</i>/(2<i>q</i>)⌋。同一二阶矩给出至少 <i>q</i>²/8 个承载 ≥<i>d</i> 条母集任务的格点。每格固定其中 <i>d</i> 条，均匀 <i>m</i> 元样本恰抽中其中两条的概率至少 1/324。有限计算为</p>
+<p class="eq">324 C(<i>d</i>,2) C(<i>h</i>−<i>d</i>,<i>m</i>−2) ≥ C(<i>h</i>,<i>m</i>)。</p>
+<p>当 <i>q</i> 充分大，有 <i>h</i>≤9(<i>d</i>−1)(<i>m</i>−1)，推出 C(<i>h</i>,2)≤162 C(<i>d</i>,2) C(<i>m</i>,2)。条件于已抽两个固定元素，从 <i>h</i>−2 个元素中再取 <i>m</i>−2 个，碰到余下 <i>d</i>−2 个的概率至多 (<i>m</i>−2)(<i>d</i>−2)/(<i>h</i>−2)≤1/2。相乘即得上式。承载至少两条样本线的格数期望 ≥<i>q</i>²/2592，而它始终 ≤<i>q</i>²。因此至少 1/5000 的样本有 ⌊<i>q</i>²/10000⌋ 个双重见证格。</p>
+<p>对这些样本取 <i>s</i>=⌊<i>q</i>/50000⌋，每步选一格登记两条新线。行列占用和已登记任务共删去至多 4<i>sq</i> 格，剩余宽度仍足以控制峰值。此后逐线补余下至多 <i>m</i>−2<i>s</i> 条。在新任务线上，已锁位置的行、列至多各删一格；最坏可选格数仍 ≥<i>q</i>−2(<i>m</i>−<i>s</i>)=Ω(<i>q</i>)。控制附带相交时，每条其余监测线与当前任务相交至多一次，每条主动指定线最多单独加一。最后补全排列。<code>Reuse.plane_linear_sample_reuse</code> 给出真实射影平面上的终式。若只要求每种任务取一个行列互异的格，彩虹匹配理论早已能超过半阶。这里同时控制全部监测线的峰值并补全满配对。[<a href="https://arxiv.org/abs/1609.06346">Pokrovskiy</a>]</p></section>
+<section><h2>3　达到样本降幂需要多少额外收益</h2>
+<p>设 <i>m</i>≈<i>q</i><sup>1+ε</sup>，0&lt;γ&lt;ε&lt;1。一个点至多命中 <i>q</i>+1 条线。令 <i>r</i><sub>i</sub> 是每步尚未命中的真实线数，Δ<sub>i</sub>=<i>r</i><sub>i</sub>−<i>r</i><sub>i+1</sub>。只看到首次下降到目标 <i>t</i>=⌊<i>m q</i><sup>−γ</sup>⌋ 的时刻。最后余量大于 <i>t</i>−(<i>q</i>+1)，故整段 Δ<sub>i</sub>/<i>r</i><sub>i</sub>≤τ=<i>o</i>(1)。将 −ln(1−<i>x</i>)≤<i>x</i>/(1−τ) 逐步相加，得</p>
+<p class="eq">∑<sub>i</sub> Δ<sub>i</sub> / (<i>r</i><sub>i</sub>/<i>q</i>) ≥ (1−τ) γ<i>q</i> ln <i>q</i>。</p>
+<p>一张配对只有 <i>q</i> 个位置。第 1 节每步选择接近当时均值的点，归一化收益总额只有 <i>O</i>(<i>q</i>)。若从 <i>m</i> 条真实漏线出发要降幂，整个第二层的平均归一化收益必须达到对数量级。若第一层已经留下更小余量，应将上述式子的 γ ln <i>q</i> 换成该层实际承担的 ln(<i>r</i><sub>0</sub>/<i>r</i><sub>终</sub>)。</p>
+<p>对任意超线性母集，两层都用上述构造可取得无条件的全局常比例界 (e<sup>−2</sup>+<i>o</i>(1))|<i>H</i>|。先把首层并入禁板，每条轴的禁度最多增加一。取超线性门槛 <i>h</i>≤e<sup>−2</sup>|<i>H</i>|。若真实余集大小 ≥<i>h</i>，对它再次应用主定理，两个因子相乘；若已经小于 <i>h</i>，用原母集为输入取得第二张合法配对即可。全程等量，所得两张图不交。</p>
+<h3>一个直接接到全局定理的局部判据</h3>
+<p>对一份样本 <i>T</i> 和同一个候选最终输出 <i>B</i>，令 <i>v</i><sub>ℓ</sub> 表示该输出对任务 ℓ 的命中数。记 <i>I</i>=∑<i>v</i><sub>ℓ</sub>、<i>S</i>=∑(<i>v</i><sub>ℓ</sub>−1)<sub>+</sub>、<i>P</i>=∑ C(<i>v</i><sub>ℓ</sub>,2)。逐线有</p>
+<p class="eq">漏数 + <i>I</i> = |<i>T</i>| + <i>S</i>，　<i>S</i> ≤ <i>P</i>，　2<i>P</i> ≤ <i>kS</i>　(各线负载 ≤ <i>k</i>)。</p>
+<p>因此 |<i>T</i>|+<i>P</i>≤<i>I</i>+<i>t</i> 足以保证漏数≤<i>t</i>。固定母集、禁板和候选类 ℱ。均匀抽取 <i>m</i>≤<i>h</i> 条，<i>h</i> 是母集大小，θ&gt;0 是有合格候选的样本所占比例，<i>r</i>=⌊<i>m</i>/2⌋，4<i>t</i>≤<i>m</i>。前期容错抽样给出某个候选的全局漏数 <i>U</i> 满足</p>
+<p class="eq"><i>rU/h</i> ≤ ln(1/θ) + ln|ℱ| + <i>t</i> ln 4。</p>
+<p>取 <i>h</i>≤2<i>q</i>²、|ℱ|≤(<i>q</i>!)²。如果 <i>t</i>、ln(1/θ) 均为 <i>O</i>(<i>q</i><sup>1+ε−γ</sup>)，则任意 0&lt;δ&lt;min(ε,γ) 对充分大 <i>q</i> 都有 <i>U</i>≤<i>q</i><sup>2−δ</sup>。<code>Collisions.transfer</code> 已把局部关联与重合判据直接接到这个有限全局结论。找到达到判据的合法候选及足够多成功样本仍是存在性缺口。</p></section>
+<section><h2>4　超卵形首层的外线上究竟发生了什么</h2>
+<p>设首层扩充成超卵形 <i>A</i>，即 <i>q</i>+2 个点且每线至多两点。例如，将每线至多两点的仿射满配对加上行、列无穷远点即得这种点集。其每条线交 0 或 2 点，由过 <i>A</i> 上一点的线束计数可得。令 <i>H</i> 是 <i>A</i> 的全部外线。由点线关联和两点定一线，|<i>H</i>|=<i>q</i>(<i>q</i>−1)/2，每个 <i>A</i> 外点处恰有 <i>q</i>/2 条外线。于是任意 <i>q</i> 点第二层 <i>B</i> 在 <i>H</i> 上的关联总数恰为 <i>q</i>(<i>q</i>−|<i>A</i>∩<i>B</i>|)/2。</p>
+<p>若 <i>B</i> 避开 <i>A</i>，令 <i>U</i> 是共同漏线数，<i>S</i>、<i>P</i> 在全体外线上计算。第 3 节的恒等式给出</p>
+<p class="eq"><i>S</i> = <i>U</i> + <i>q</i>/2，　　 <i>U</i>+<i>q</i>/2 ≤ <i>P</i> ≤ (<i>k</i>/2)(<i>U</i>+<i>q</i>/2)。</p>
+<p>这里 <i>P</i> 恰数第二层中连线为首层外线的无序点对。这个判据涵盖任意非线性第二层。若 <i>k</i>=<i>q</i><sup>o(1)</sup>，使共同漏线数获得固定幂次节省，与使这种点对数获得某个固定幂次节省等价，允许缩小指数。该等价针对一个固定的超卵形首层及其全部外线。</p>
+<h3>偏离加性模板多少才有可能突破</h3>
+<p>取与 <i>A</i> 相交的无穷远线，在其上取 <i>d</i> 个不在 <i>A</i> 上的方向 <i>D</i>。这 <i>d</i> 个方向共含 <i>dq</i>/2 条外线，称为带内外线。令 <i>B</i> 是 <i>q</i> 个仿射点，带外每条外线均被它命中。设带内恰被 <i>B</i> 命中一次的外线有 σ 条。令 <i>C</i> 由 <i>B</i> 任意删点、再加入至多 <i>a</i> 个新的仿射点得到。写 <i>U</i>(<i>C</i>) 为 <i>C</i> 漏掉的首层外线总数，则</p>
+<p class="eq">4<i>U</i>(<i>C</i>) + 4<i>ad</i> + 2σ ≥ <i>q</i>(<i>d</i>−1+|<i>A</i>∩<i>B</i>|)。</p>
+<p>证明只须分配已知的总关联数。每条带外外线至少花一次关联，带内每条命中线除 σ 条外至少花两次。每新增一点，在每个带内方向至多多命中一线，故至多挽回 <i>ad</i> 条。保留交项即得上式。若 <i>B</i> 的割线方向均在 <i>D</i>，从 <i>B</i> 中一点向其余 <i>q</i>−1 点作线，每方向至多容纳 <i>k</i>−1 个其余点，故 <i>d</i>(<i>k</i>−1)≥<i>q</i>−1。</p></section>
+<section><h2>5　哪些自适应策略已被排除</h2>
+<p>在线性 spread 的加性仿射坐标中，若第二层是加性置换图 <i>y</i>=<i>f</i>(<i>x</i>)+<i>b</i>，方向算子为 <i>a</i>，截距方程是 (<i>f</i>−<i>a</i>)(<i>x</i>)=<i>t</i>−<i>b</i>。若差映射可逆，各纤维恰有一点；若不可逆，非空纤维是非平凡核的陪集，均至少有两点。取不可逆方向组成 <i>D</i>，则 σ=0，所有割线方向均在 <i>D</i>。这里要求行、列为配对轴，首层加上两轴无穷远点为超卵形。<code>additive_fibers</code> 单独核验了有限交换群上的纤维二分。</p>
+<p>固定 0&lt;ξ&lt;1/4，若 <i>a</i>≤(1/4−ξ)<i>q</i>，则第 4 节给出</p>
+<p class="eq"><i>U</i>(<i>C</i>) ≥ ξ<i>q</i>(<i>q</i>−1)/(<i>k</i>−1) − <i>q</i>/4。</p>
+<p>允许算法看完样本再选模板和补丁。只要每个最终输出属于上述类，且输出是一个满配对，一个固定首层只需计至多 <i>q</i>! 个不同输出；即使每个输出有很多底层模板，也可为每个输出固定一个证书。设 <i>m</i>≈<i>q</i><sup>1+ε</sup>，<i>t</i>≤<i>m q</i><sup>−γ</sup>，<i>k</i>=<i>o</i>(ln <i>q</i>)。把 <i>U</i> 下界代回容错抽样式，得到</p>
+<p class="eq">ln(1/θ) ≥ Ω<sub>ξ</sub>(<i>m/k</i>) − <i>O</i>(<i>q</i> ln <i>q</i> + <i>t</i>) = Ω<sub>ξ</sub>(<i>m/k</i>)。</p>
+<p>所以在<b>同一个固定超卵形首层的全部外线</b>上均匀抽样，这类第二层成功比例至多 exp(−Ω<sub>ξ</sub>(<i>m/k</i>))。它低于本文用熵估计推出全局界的充分成功率 exp(−<i>O</i>(<i>m q</i><sup>−γ</sup>))。若母集只是被其他层筛过的外线子集，或首层本身随样本改变，以上推论需要新的论证。对于一般模板，σ 的实测值直接进入第 4 节，允许研究大量单点截距如何改变结论。</p>
+<h3>可独立复算的有限例子</h3><table><thead><tr><th>阶与峰值</th><th>异常方向</th><th>初始漏线</th><th>外线点对数</th><th>换入两点后漏线</th></tr></thead><tbody><tr><td>8，2</td><td>7</td><td>12</td><td>16</td><td>9</td></tr><tr><td>8，4</td><td>5</td><td>9</td><td>16</td><td>8</td></tr><tr><td>16，4</td><td>9</td><td>40</td><td>72</td><td>39</td></tr></tbody></table>
+<p>首层为 <i>y=x</i>²。枚举遍历 8 阶全部 525 张与首层不交的仿射加性置换图，16 阶检查到找到指定峰值的前 1,989 张。表内末列对指定的一次换位计数，未取最优值。小阶记录检验了实现，渐近下界来自上面的证明。</p></section>
+<section><h2>6　补全以后，哪些点仍是唯一见证</h2>
+<p>此前“登记”允许之后又有另一个点落在同一条线上。现在要求某格是整张最终配对与某条任务线的唯一交点。若该线也避开首层，则这个格还是两层合并后的唯一见证。这里的“永久”指固定的最终配对；将来任意修改它当然可能改变相交情况。</p>
+<p>设 <i>m</i>≥<i>q</i> 条任务线上的格子均避开禁板，禁点在每行、每列至多 <i>g</i>≤<i>q</i>/8。令 <i>p</i>=1/(3e³)。对充分大的阶，存在一张全新浅满配对，在至少 ⌊<i>p</i>²<i>q</i>/256⌋ 个不同的点上，每点是至少 ⌊<i>pm</i>/(8<i>q</i>)⌋ 条任务线的唯一见证。两组的线自动互异。这些常数来自证明中的统一预算，没有做最优化。</p>
+<h3>证明</h3><p>在合法满配对中均匀取 π。令 <i>b</i>=⌊<i>q</i>/2⌋。用两行交换估计选中一个指定格的概率，再逐格禁止同一条任务的其他格，可得完全避开该任务的比例至少 (1−1/<i>b</i>)<sup>q</sup>。为了强制它只在指定行 <i>x</i> 相交，用三行交换将原占据目标列的行、当前行和一个辅助行重排。至少 <i>b</i> 个可用辅助行、每个目标最多 <i>q</i>² 个逆像，故每条任务恰有一个见证的概率至少 (<i>b/q</i>)(1−1/<i>b</i>)<sup>q</sup> ≥ <i>p</i>。唯一见证所在行互斥，可按行求和。详见 <code>PermanentTask.private_mass</code>。</p>
+<p>令 <i>X</i><sub>x</sub> 为 π 的第 <i>x</i> 行所独占的任务数，则 E∑<i>X</i><sub>x</sub>≥<i>pm</i>。每格被选中的概率至多 1/<i>b</i>。用第 1 节的线对计数并注意 <i>X</i><sub>x</sub> 不超过经过该格的任务数，有 E∑<i>X</i><sub>x</sub>²≤<i>m</i>(<i>m</i>+<i>q</i>)/<i>b</i>。合法排列中超过峰值 <i>k</i> 的比例至多 |<i>M</i>| C(<i>q</i>,<i>k</i>)/<i>c</i><sup>k</sup>，<i>M</i> 是受监测的线，<i>c</i>+<i>k</i>+2<i>g</i>≤<i>q</i>+1。取 <i>c</i> 为 <i>q</i> 的正常数比例，取适当的次对数 <i>k</i>，使该比例低于 <i>p</i>/8。</p>
+<p>令 <i>h</i>=⌊<i>pm</i>/(8<i>q</i>)⌋、<i>s</i>=⌊<i>p</i>²<i>q</i>/256⌋、<i>K</i>=32<i>m</i>/(<i>pq</i>)。若所有浅配对都少于 <i>s</i> 个满足 <i>X</i><sub>x</sub>≥<i>h</i> 的行，则逐行分组给出 <i>K</i>∑<i>X</i><sub>x</sub>≤<i>Khq</i>+<i>K</i>²<i>s</i>+∑<i>X</i><sub>x</sub>²；坏配对额外至多按 <i>Km</i> 收费。取期望并代入上述预算，右端严格小于 <i>Kpm</i>，与第一矩矛盾。</p>
+<p>单匹配交数的近似 Poisson 律在正则稠密扩张二分图上已有研究。此处的用途是对非正则禁板同时控制多条几何任务的独占、中心数及全图峰值。[<a href="https://doi.org/10.1002/rsa.21172">Granet–Joos</a>]</p></section>
+<section><h2>7　允许任务线经过曾撤去的点</h2>
+<p>若首轮漏线曾在更早的轮次被命中过，整线避开历史的假设可能失效。设任务集含 <i>m</i>≥<i>q</i> 条线，记 <i>F</i> 为全部禁格。仍假设行、列禁度都 ≤<i>g</i>≤<i>q</i>/8。现在对一条任务只能在它剩下的许可格上使用第 6 节的三行交换。对该任务先屏蔽其余格点，每行、每列禁度最多增加一。因此该任务每个许可格作为唯一见证的概率仍至少是 <i>p/q</i>。</p>
+<p>要估计全部任务的许可格总数，只需对 <i>F</i> 中格点的任务度数 <i>d</i>(<i>z</i>) 求和。历史有 |<i>F</i>|≤<i>qg</i> 个禁格，用第 1 节的方差界和柯西不等式，得到</p>
+<p class="eq">∑<sub>z∈F</sub> <i>d</i>(<i>z</i>) ≤ (<i>m/q</i>)|<i>F</i>| + √(|<i>F</i>| <i>qm</i>) ≤ <i>gm</i> + <i>q</i>√(<i>gm</i>)。</p>
+<p>因此合法关联数至少是 <i>qm</i>−<i>gm</i>−<i>q</i>√(<i>gm</i>)。在上述参数下损失比例 ≤1/8+1/√8&lt;1/2。对所有许可格求和，独占任务总数的期望至少为 <i>pm</i>/2。二阶矩和峰值的尾估计都只用禁板度数和直线的两两相交性质。合法满配对的存在由 Hall 定理保证。令 <i>P</i>=<i>p</i>/2=1/(6e³)，代入第 6 节的提取不等式，得到</p>
+<p class="eq">不同独占中心数 ≥ ⌊<i>P</i>²<i>q</i>/256⌋，<br>每个中心负责的唯一命中任务数 ≥ ⌊<i>Pm</i>/(8<i>q</i>)⌋。</p>
+<p>取 <i>m</i>=⌊<i>q</i><sup>1+ε</sup>⌋ 时，两个下界均趋于无穷。该结论作用于每一个实际任务集，禁板和任务可在看完第一层后指定。若 <i>m</i> 与 <i>q</i> 同阶，第二个下取整可能为零。独占的范围是该张完整配对；若任务原本被第一层漏掉，同样是两层并集中的唯一见证。第 1 节的登记构造和这里的独占构造可以选取不同的配对。<code>PermanentTask.many_private_history_centers</code> 给出无需整线避开历史的正式结论。</p></section>
+<section><h2>文献、优先权与核验入口</h2>
+<p>1983 年 Erdős–Silverman–Stein 得到任意平面上任一首项系数大于 2e 的对数界。前期主定理给出所有阶的显式峰值 ⌈e ln <i>q</i>−½ ln ln <i>q</i>+64⌉。本文的局部结果没有进一步减小该普遍峰值。经典 Galois 平面的代数构造有不同的适用范围。[<a href="https://www.renyi.hu/~p_erdos/1983-07.pdf">Erdős–Silverman–Stein</a>；<a href="https://doi.org/10.1007/s10623-026-01958-z">Asgarli–Ghioca–Yip</a>]</p>
+<p>关联二阶矩承接设计关联界；随机直线抽样及经济覆盖亦有前史。本文的正向陈述同时控制全新点、行列、全线峰值、互异任务分组及其量词。[<a href="https://arxiv.org/abs/1407.7513">Lund–Saraf</a>；<a href="https://www.researchwithrutgers.org/en/publications/on-a-problem-of-erd%C5%91s-and-lov%C3%A1sz-random-lines-in-a-projective-pla/">Kahn</a>；<a href="https://web.math.princeton.edu/~nalon/PDFS/abkv4.pdf">Alon–Bollobás–Kim–Vu</a>]</p>
+<p>Giulietti 已研究偶阶经典平面中圆锥曲线外线的完全覆盖及极值点集。函数图的确定方向有 Blokhuis、Ball、Brouwer、Storme、Szőnyi 的专门研究。两张同首项二次图的正比例漏线下界也已有 GitHub 公开证明。本文定量追踪带内单点截距、任意补丁规模和容错样本频率。[<a href="https://doi.org/10.1016/j.ejc.2004.10.005">Giulietti</a>；<a href="https://web.mat.upc.edu/simeon.michael.ball/direction.pdf">图的割线方向</a>；<a href="https://github.com/1337isnot1337/solved-conjectures/pull/833">公开的多项式图结果</a>]</p>
+<p>11 月 26 日 GitHub 已合并关于固定特征、固定核域维数的线性 spread 平移平面的有界阻塞集证明，与前期档案的部分静态结论重合。该结论和有限实例应列作前作。详细检索式、固定提交和此前单项式课题的重合见仓库 <code>PRIORITY.md</code>。[<a href="https://github.com/1337isnot1337/solved-conjectures/pull/863">PR 863</a>；<a href="https://github.com/arhancanli/quantavane-erdos-results/tree/main/1159">有限阶证书</a>]</p>
+<h3>复核方式</h3><p>下载仓库，执行 <code>cd lean</code>、<code>lake exe cache get</code>，返回仓库根目录后执行 <code>python checks/verify.py</code>。统一入口 <code>lean/PointReuseResults.lean</code> 导入本轮证明与早前普遍上界。日志给出实际重放的声明数，源码清单可逐文件校验。核验只使用 Lean 的标准基础公理。尚无独立领域专家审核陈述与原问题的对应。工作由人设定问题、约束和研究方向，AI 参与推导、写作与形式化。</p></section>
+</body></html>
