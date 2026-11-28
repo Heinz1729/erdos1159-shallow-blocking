@@ -1,0 +1,55 @@
+Erdős #1159 — 最终主定理核验记录
+核验日期　2026-11-26（北京时间）
+
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+mathlib v4.8.0 @ b5eba595428809e96f3ed113bc7ba776c5f801ac
+
+本工程的全部 Lean 源码复制到没有任何项目 .olean 的新目录后编译。
+外部依赖使用锁定版本和 mathlib 发布的编译缓存。
+
+lake build                                             exit 0
+lake env lean Erdos1159.lean                           exit 0
+lake env lean --run ReplayProject.lean FullTheorem     exit 0
+
+Erdos1159.projectivePlane_logarithmic_blocking : ∀ (P : Type u_2) (L : Type u_1) [inst : Membership P L]
+  [inst_1 : Configuration.ProjectivePlane P L] [inst_2 : Finite P] [inst_3 : Finite L],
+  let q := Configuration.ProjectivePlane.order P L;
+  ∃ S,
+    ∀ (l : L),
+      let m := Nat.card { x // x ∈ S ∧ x ∈ l };
+      1 ≤ m ∧ m ≤ ⌈Real.exp 1 * (↑q).log - (↑q).log.log / 2 + 64⌉₊
+'Erdos1159.projectivePlane_logarithmic_blocking' depends on axioms: [Quot.sound, propext, Classical.choice]
+
+kernel replay passed: 202 declarations, 161 theorems; project axioms 0
+重放器只先导入外部依赖，在新环境中重新核验项目的全部安全逻辑声明。
+从重放目标排除了编译器生成的 unsafe / partial 辅助项。项目自设公理数为 0。
+已扫描项目源码，无占位证明、原生判定捷径或新增的 axiom 声明。
+
+lake env lean --run ReplayClosure.lean                 exit 0
+closure beyond Init: 13570 declarations; additional axioms: []
+proof dependency closure replayed against Init: 13570 declarations
+在只预载 Lean.Init 的新环境中，内核重放主定理完整证明依赖，包括实际引用的 mathlib 声明。
+
+源文件 SHA-256
+10cc0a425a89361436a55556e507c3224a789ba456443fa9f59bb8f3381184d5  Atom.lean
+f8ebec8d5d2e2b10b3310818f9881b4639158b464b5339114dc3705bb028be19  EmptyNumeric.lean
+e86681f290e50b6472178ff681e7e1804e5343bc911ae10a0a6f69f0b34a9077  Erdos1159.lean
+6407861258a3c7c371b9db54c0215e53661842d9960d41d193e67183dd1980ba  Estimates.lean
+2a27fbc3030261c5bdeb56113b1227c542b8bb8c3b9b6408a8a7dd43aca4f138  FullTheorem.lean
+7be6d8b8a7f41872537dbb20f7dc95520e6400e4b30a4d27cf015a47e6442293  Geometry.lean
+aebe675157dd2fb3754bdf8938c32c5611e1bd64a02c61404e140920325c4894  IncidenceBounds.lean
+04981bd694158561658ce997c5fd52e93b29c7e357291655c362b9e7ecdee28d  LineWitness.lean
+7fa767eb9114a1c93f785983f07498133c4629c58d1584e1ebcb9efa0e2e2eae  LocalLineBounds.lean
+2db93f3fa1cbd73f1ab57ae2ef1b84bbc79afa3457b70c98bd905d19ef6e8e06  Parameters.lean
+f8c7ee945f44d2548e1cb941dbac1f12b58be7bb97b508d8e744bb0058f90b7b  PlaneRepair.lean
+074d39c8804e3d49bc69b4751c4102a31ae3a87c6ab6cd26cec08b94563c5fec  ProductSampling.lean
+2321ce8f861c9b12d33656ed64fdaa768b83c4a5160401bb4fab450e28992550  RepairPotential.lean
+bc2ceb5a092d16663c97df674b200db4de807a71f94eca1c029edf508b76f50b  ReplayProject.lean
+e73aa28213433ec87a36a7e7e99c852f27028918383d99d2d574be24603d5b31  StandardPlane.lean
+a3758eadbb1816f1f35c1febd4f61fe541e06b865584140b34d4313944a17c2d  Tilt.lean
+5fcb92d3efaffbab2ec76aff81acf7572d4da1e13dcdfd1b97fe4ada4aa420e8  Trim.lean
+23598614e9e10acc98e035712d7bceaa909b75ed8c3803db2ee5d2feaa0616c5  WitnessMoment.lean
+aef798fb65f662d62594e84511a3dab5b09a0000e8a6603d8fd83a99122fb9de  lake-manifest.json
+ca8a21e030e7d61ead5639668ed50b875217d6d9da92afa19f68b21ce8719045  lakefile.lean
+61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0  lean-toolchain
+2e7b8f88a080c40aebca4886d702d99ff1c5677ca8d20ac4ace95eb1ccffee1d  ReplayClosure.lean

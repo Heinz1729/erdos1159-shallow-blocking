@@ -1,3 +1,5 @@
 * text=auto eol=lf
 *.pdf binary
 *.zip binary
+archive/evidence/*.txt -text whitespace=cr-at-eol
+archive/milestones/** -text whitespace=cr-at-eol
