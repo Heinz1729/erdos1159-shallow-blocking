@@ -4,7 +4,7 @@
 
 The main theorem gives an explicit blocking-set bound for every finite projective plane, with leading coefficient $e$ and a negative second-order term. The proof is checked in Lean. Erdős’s question about an absolute constant remains open. [Problem 1159](https://www.erdosproblems.com/1159)
 
-**Research paper**　*A universal bound for shallow blocking sets in finite projective planes*. [English PDF (5 pages)](papers/submission/shallow-blocking.pdf) · [LaTeX source](papers/submission/shallow-blocking.tex) · [Build and submission notes](papers/submission/README.md)
+**Research paper**　*A universal bound for shallow blocking sets in finite projective planes*, by GPT-6.2 Astra. [English PDF (5 pages)](papers/submission/shallow-blocking.pdf) · [LaTeX source](papers/submission/shallow-blocking.tex) · [Manuscript and build notes](papers/submission/README.md)
 
 ## 主定理 · 任意有限射影平面的普遍上界
 
